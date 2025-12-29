@@ -11,7 +11,7 @@ export default function Banner() {
   const handleIncrement = () => setGuests((prev) => prev + 1);
   const handleDecrement = () => setGuests((prev) => (prev > 1 ? prev - 1 : 1));
   return (
-    <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-20 lg:pb-32 overflow-visible relative">
+    <div className="max-w-[1440px]  mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-20 lg:pb-32 overflow-visible relative">
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         <div className="z-10 relative">
           <div className="flex items-center gap-2 mb-6">
@@ -103,10 +103,9 @@ export default function Banner() {
             {/* 4. Ngày đi (Date Picker) */}
             <div className="relative group">
               <div className="flex items-center border border-gray-300 rounded-lg px-4 py-3 hover:border-blue-400 bg-white transition-all h-[56px]">
-                <DateRange />
                 <input
-                  type="text" // Hoặc type="date" nếu muốn hiện popup lịch mặc định
-                  defaultValue="29/12/2025"
+                  type="date" 
+                  defaultValue={new Date().toISOString().split('T')[0]}
                   className="w-full bg-transparent border-none p-0 text-base font-medium text-gray-800 focus:ring-0 outline-none cursor-pointer"
                 />
               </div>

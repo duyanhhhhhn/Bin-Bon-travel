@@ -39,24 +39,20 @@ const topFeatures: FeatureProps[] = [
 
 export default function WhyChooseUs() {
   return (
-    <section className="py-16 bg-white relative overflow-hidden">
-      <div
-        className="absolute inset-0 opacity-[0.03] pointer-events-none"
-        style={{
-          backgroundImage: "radial-gradient(#000 1px, transparent 1px)",
-          backgroundSize: "20px 20px",
-        }}
-      ></div>
-
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-20 border-b border-gray-100 pb-12">
+    <section className="bg-[#EBF6FA] py-8 overflow-hidden">
+      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8  border-b border-gray-100 pb-12">
           {topFeatures.map((feature, index) => (
             <div
               key={index}
               className="flex flex-col items-center text-center group cursor-default"
             >
-              <div className="w-auto h-20 rounded-full  mb-4 shadow-sm">
-                <img src={feature.image} alt={feature.title} className="w-full h-full object-cover" />
+              <div className="md:w-22 md:h-22 w-16 h-16 rounded-full  mb-4 shadow-sm">
+                <img
+                  src={feature.image}
+                  alt={feature.title}
+                  className="w-full h-full object-cover"
+                />
               </div>
               <h3 className="font-bold text-gray-800 text-lg mb-2">
                 {feature.title}
@@ -112,18 +108,17 @@ export default function WhyChooseUs() {
               Minh Hy Travels
             </span>
             <h2 className="text-3xl md:text-4xl font-bold text-gray-800 mb-6 leading-tight">
-              Dịch Vụ Thuê Xe Du Lịch Uy Tín - Giá Cạnh Tranh | Minh Hy
-              Travels
+              Dịch Vụ Thuê Xe Du Lịch Uy Tín - Giá Cạnh Tranh | Minh Hy Travels
             </h2>
             <p className="text-gray-500 mb-8 leading-relaxed text-justify">
-              Minh Hy Travels tự hào là đơn vị hàng đầu trong việc cung cấp
-              dịch vụ thuê xe du lịch và tổ chức các tour tham quan tại Phan
-              Thiết, Bình Thuận. Với đội ngũ tài xế chuyên nghiệp và các dòng xe
-              đa dạng từ 4, 7, 16 chỗ, Limousine, đến Carnival, chúng tôi cam
-              kết mang đến cho bạn những hành trình an toàn, thoải mái và đầy
-              trải nghiệm. Hãy để chúng tôi đồng hành cùng bạn khám phá những
-              điểm đến hấp dẫn như Phan Thiết, Mũi Né, Cù Lao Câu, Bàu Trắng,
-              Nha Trang, và Vũng Tàu.
+              Minh Hy Travels tự hào là đơn vị hàng đầu trong việc cung cấp dịch
+              vụ thuê xe du lịch và tổ chức các tour tham quan tại Phan Thiết,
+              Bình Thuận. Với đội ngũ tài xế chuyên nghiệp và các dòng xe đa
+              dạng từ 4, 7, 16 chỗ, Limousine, đến Carnival, chúng tôi cam kết
+              mang đến cho bạn những hành trình an toàn, thoải mái và đầy trải
+              nghiệm. Hãy để chúng tôi đồng hành cùng bạn khám phá những điểm
+              đến hấp dẫn như Phan Thiết, Mũi Né, Cù Lao Câu, Bàu Trắng, Nha
+              Trang, và Vũng Tàu.
             </p>
 
             {/* Feature List nhỏ */}
@@ -153,9 +148,8 @@ export default function WhyChooseUs() {
                     Có Mặt Khắp Nơi:
                   </h4>
                   <p className="text-gray-500 text-sm mt-1">
-                    Minh Hy Travels sẽ là bạn đồng hành cùng Quý khách trên
-                    mọi nẻo đường, mang đến trải nghiệm tuyệt vời ở mọi nơi bạn
-                    đến.
+                    Minh Hy Travels sẽ là bạn đồng hành cùng Quý khách trên mọi
+                    nẻo đường, mang đến trải nghiệm tuyệt vời ở mọi nơi bạn đến.
                   </p>
                 </div>
               </div>

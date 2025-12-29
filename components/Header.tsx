@@ -6,7 +6,6 @@ import Link from "next/link";
 // MUI Icons
 import CallOutlinedIcon from "@mui/icons-material/CallOutlined";
 import EmailOutlinedIcon from "@mui/icons-material/EmailOutlined";
-import HomeOutlinedIcon from "@mui/icons-material/HomeOutlined";
 import ExpandMoreIcon from "@mui/icons-material/ExpandMore";
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 import MenuIcon from "@mui/icons-material/Menu";
@@ -14,9 +13,14 @@ import CloseIcon from "@mui/icons-material/Close";
 
 export default function Header() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [settingLanguage, setSettingLanguage] = useState("vi");
 
   const toggleMobileMenu = () => {
     setIsMobileMenuOpen(!isMobileMenuOpen);
+  };
+
+  const handleSettingLanguage = (language: string) => {
+    setSettingLanguage(language);
   };
 
   return (
@@ -26,11 +30,11 @@ export default function Header() {
         <div className="flex flex-row justify-between items-center py-2 text-sm text-gray-600">
           <div className="flex flex-col sm:flex-row items-center space-y-2 sm:space-y-0 sm:space-x-6">
             <a
-              href="tel:0945474264"
+              href="tel:0393934534"
               className="flex  hover:text-primary transition-colors font-bold"
             >
               <CallOutlinedIcon fontSize="small" className="mr-1.5" />
-              <span className="font-medium">0945 474 264</span>
+              <span className="font-medium">0393 934 534</span>
             </a>
             <span className="hidden sm:inline-block text-gray-300">|</span>
             <a
@@ -42,16 +46,31 @@ export default function Header() {
             </a>
           </div>
           <div className="flex items-center mt-2 md:mt-0 space-x-3">
-            <button className="px-3 py-1 rounded-full border border-gray-300  hover:border-primary hover:text-primary transition-colors font-medium text-xs sm:text-sm">
+            <button
+              onClick={() => handleSettingLanguage("vi")}
+              className={`px-3 py-1 rounded-full  ${
+                settingLanguage === "vi" ? "border border-gray-300" : ""
+              }  hover:border-primary hover:text-primary transition-colors font-medium text-xs sm:text-sm`}
+            >
               Tiếng Việt
             </button>
             <span className="text-gray-300">|</span>
-            <button className="hover:text-primary transition-colors font-medium text-xs sm:text-sm">
+            <button
+              onClick={() => handleSettingLanguage("en")}
+              className={`px-3 py-1 rounded-full  ${
+                settingLanguage === "en" ? "border" : ""
+              }  hover:border-primary hover:text-primary transition-colors font-medium text-xs sm:text-sm`}
+            >
               English
             </button>
             <span className="text-gray-300">|</span>
 
-            <button className="hover:text-primary transition-colors font-medium text-xs sm:text-sm ">
+            <button
+              onClick={() => handleSettingLanguage("zh")}
+              className={`px-3 py-1 rounded-full  ${
+                settingLanguage === "zh" ? "border border-gray-300" : ""
+              }  hover:border-primary hover:text-primary transition-colors font-medium text-xs sm:text-sm `}
+            >
               Chinese
             </button>
           </div>
@@ -92,13 +111,7 @@ export default function Header() {
             {/* Desktop Navigation */}
             <nav className="hidden lg:flex items-center space-x-6 xl:space-x-8">
               <Link
-                href="/"
-                className="flex items-center text-gray-700 hover:text-primary font-bold text-base transition-colors"
-              >
-                <HomeOutlinedIcon className="text-lg mr-1" />
-              </Link>
-              <Link
-                href="#"
+                href="/gioi-thieu"
                 className="text-gray-700 hover:text-primary font-bold text-base transition-colors"
               >
                 Giới Thiệu
@@ -112,19 +125,19 @@ export default function Header() {
                 </button>
                 <div className="absolute left-0 mt-2 w-48 bg-white rounded-md shadow-lg py-1 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 transform origin-top-left z-50">
                   <Link
-                    href="#"
+                    href="/thue-xe/4-cho"
                     className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100"
                   >
                     Xe 4 chỗ
                   </Link>
                   <Link
-                    href="#"
+                    href="/thue-xe/7-cho"
                     className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100"
                   >
                     Xe 7 chỗ
                   </Link>
                   <Link
-                    href="#"
+                    href="/thue-xe/16-cho"
                     className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100"
                   >
                     Xe 16 chỗ
@@ -133,36 +146,26 @@ export default function Header() {
               </div>
 
               <Link
-                href="#"
+                href="/tour-du-lich"
                 className="text-gray-700 hover:text-primary font-bold text-base transition-colors"
               >
                 Tour Du Lịch
               </Link>
               <Link
-                href="#"
+                href="/tin-tuc"
                 className="text-gray-700 hover:text-primary font-bold text-base transition-colors"
               >
-                Tin Tức
+               Cẩm Nang Du Lịch
               </Link>
-              <Link
-                href="#"
-                className="text-gray-700 hover:text-primary font-bold text-base transition-colors"
-              >
-                Album
-              </Link>
-              <Link
-                href="#"
-                className="text-gray-700 hover:text-primary font-bold text-base transition-colors"
-              >
-                Liên Hệ
-              </Link>
+
+            
             </nav>
 
             {/* CTA Button (Desktop) */}
             <div className="hidden lg:block">
               <Link
-                href="#"
-                className="bg-[#8B5E3C] hover:bg-[#8B5E3C]/80  text-white font-extrabold py-2.5 px-6 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 flex items-center transform hover:-translate-y-0.5"
+                href="/dat-xe"
+                className="bg-[#1CA8CB] hover:bg-[#1CA8CB]/80  text-white font-extrabold py-2.5 px-6 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 flex items-center transform hover:-translate-y-0.5"
               >
                 <span className="tracking-wider uppercase">Đặt Xe</span>
                 <ArrowForwardIcon className="ml-2 text-lg" />
@@ -194,57 +197,43 @@ export default function Header() {
       >
         <nav className="flex flex-col p-4 space-y-3">
           <Link
-            href="#"
+            href="/"
             className="font-bold text-gray-700 hover:text-primary"
             onClick={() => setIsMobileMenuOpen(false)}
           >
             Trang Chủ
           </Link>
           <Link
-            href="#"
+            href="/gioi-thieu"
             className="font-bold text-gray-700 hover:text-primary"
             onClick={() => setIsMobileMenuOpen(false)}
           >
             Giới Thiệu
           </Link>
           <Link
-            href="#"
+            href="/thue-xe/4-cho"
             className="font-bold text-gray-700 hover:text-primary"
             onClick={() => setIsMobileMenuOpen(false)}
           >
             Thuê Xe
           </Link>
           <Link
-            href="#"
+            href="/tour-du-lich"
             className="font-bold text-gray-700 hover:text-primary"
             onClick={() => setIsMobileMenuOpen(false)}
           >
             Tour Du Lịch
           </Link>
           <Link
-            href="#"
+            href="/tin-tuc"
             className="font-bold text-gray-700 hover:text-primary"
             onClick={() => setIsMobileMenuOpen(false)}
           >
-            Tin Tức
+           Cẩm Nang Du Lịch
           </Link>
           <Link
-            href="#"
-            className="font-bold text-gray-700 hover:text-primary"
-            onClick={() => setIsMobileMenuOpen(false)}
-          >
-            Album
-          </Link>
-          <Link
-            href="#"
-            className="font-bold text-gray-700 hover:text-primary"
-            onClick={() => setIsMobileMenuOpen(false)}
-          >
-            Liên Hệ
-          </Link>
-          <Link
-            href="#"
-            className="bg-[#8B5E3C] hover:bg-[#8B5E3C]/80 text-white font-extrabold py-2.5 px-6 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 flex items-center transform hover:-translate-y-0.5"
+            href="/dat-xe"
+            className="bg-[#1CA8CB] hover:bg-[#1CA8CB]/80 text-white font-extrabold py-2.5 px-6 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 flex items-center transform hover:-translate-y-0.5"
             onClick={() => setIsMobileMenuOpen(false)}
           >
             Đặt Xe Ngay

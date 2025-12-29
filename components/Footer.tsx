@@ -35,10 +35,10 @@ export default function Footer() {
                 {[
                   {
                     title:
-                      "Địa chỉ: 135 Nguyễn Đình Chiểu, p. Hàm Tiến, tp. Phan Thiết",
+                      "Địa chỉ: 34A Nguyễn Đình Chiểu, p. Hàm Tiến, tp. Phan Thiết",
                     icon: <LocationOn />,
                   },
-                  { title: "Số điện thoại: 0945 474 264", icon: <Phone /> },
+                  { title: "Số điện thoại: 0393 934 534", icon: <Phone /> },
                   { title: "Email: minhhytravel@gmail.com", icon: <Email /> },
                 ].map((item, index) => (
                   <li key={index}>

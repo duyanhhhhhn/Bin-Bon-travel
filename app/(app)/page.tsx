@@ -5,6 +5,8 @@ import ExploreDestinations from "@/components/home/ExploreDestinations";
 import CarRentalService from "@/components/home/CarRentalService";
 import Feedback from "@/components/home/Feedback";
 import CTASection from "@/components/home/Cta";
+import JeepExperience from "@/components/home/JeepExperience";
+import MotorbikeRental from "@/components/home/MotorbikeRental";
 
 
 export default function TravelLandingPage() {
@@ -20,6 +22,10 @@ export default function TravelLandingPage() {
 
       {/* --- Car Rental Service Section --- */}
       <CarRentalService />
+      {/* --- Jeep Experience Section --- */}
+      <JeepExperience />
+      {/* --- Motorbike Rental Section --- */}
+      <MotorbikeRental />
 
       {/* --- Feedback Section --- */}
       <Feedback />

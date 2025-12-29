@@ -22,8 +22,8 @@ export default function CarRentalService() {
   };
 
   return (
-    <section className="py-16 bg-white relative">
-      <div className="max-w-[1200px] mx-auto px-4">
+    <section className="bg-[#EBF6FA] py-8 relative">
+      <div className="max-w-[1440px] mx-auto px-4">
         {/* Header & Navigation */}
         <div className="flex justify-between items-end mb-10">
           <div>
