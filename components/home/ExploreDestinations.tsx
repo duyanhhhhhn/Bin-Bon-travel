@@ -1,5 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
 import { Favorite, Star, AccessTime } from "@mui/icons-material";
+import Link from "next/link";
 
 export default function ExploreDestinations() {
   const tours = [
@@ -128,9 +129,9 @@ export default function ExploreDestinations() {
 
       {/* View All */}
       <div className="flex justify-center">
-        <button className="px-8 py-3 bg-white border border-gray-200 rounded-full font-bold text-sm text-text-main hover:bg-gray-50 hover:shadow-lg transition-all">
+        <Link href="/tour-du-lich" className="px-8 py-3 bg-white border border-gray-200 rounded-full font-bold text-sm text-text-main hover:bg-gray-50 hover:shadow-lg transition-all">
           Xem tất cả Tour
-        </button>
+        </Link>
       </div>
     </div>
   );

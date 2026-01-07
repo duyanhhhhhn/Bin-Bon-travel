@@ -11,7 +11,7 @@ export const carTypes: CarType[] = [
     id: 'xe4cho',
     name: 'Xe 4 ghế ngồi',
     description: 'Phù hợp cho 2-3 người',
-    image: '/cars/xe4cho.jpg',
+    image: '/cars/xe4cho.avif',
     alt: 'Xe 4 ghế ngồi - Phù hợp cho 2-3 người'
   },
   {

@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 /* eslint-disable @next/next/no-img-element */
 export default function HeroBanner() {
   return (
@@ -26,9 +28,9 @@ export default function HeroBanner() {
             riêng của bạn.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <button className="bg-white/10 backdrop-blur-md border border-white/30 text-white hover:bg-white hover:text-slate-900 rounded-full px-10 py-4 text-lg font-bold transition-all">
+            <Link href="/tour-du-lich" className="bg-white/10 backdrop-blur-md border border-white/30 text-white hover:bg-white hover:text-slate-900 rounded-full px-10 py-4 text-lg font-bold transition-all">
               Xem tất cả các tour
-            </button>
+            </Link>
             <button className="bg-white/10 backdrop-blur-md border border-white/30 text-white hover:bg-white hover:text-slate-900 rounded-full px-10 py-4 text-lg font-bold transition-all">
               Liên Hệ Tư Vấn
             </button>

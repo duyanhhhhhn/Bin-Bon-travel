@@ -4,7 +4,7 @@
 const contactLinks = [
   {
     name: "Hotline",
-    icon: "/social/phone.svg",
+    icon: "/social/call.svg",
     href: "tel:0393934534", // Thay số điện thoại của bạn
     delay: "delay-0",
   },
