@@ -56,8 +56,8 @@ export default function SettingsPage() {
         </div>
       </header>
 
-      <div className="flex-1 overflow-auto p-4 sm:p-6 lg:p-8">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-3 gap-8">
+      <div className="flex-1 overflow-auto py-4">
+        <div className=" grid grid-cols-1 lg:grid-cols-3 gap-8">
           <div className="lg:col-span-1 space-y-6">
             <section className="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
               <div className="p-6 flex flex-col items-center border-b border-slate-100">
