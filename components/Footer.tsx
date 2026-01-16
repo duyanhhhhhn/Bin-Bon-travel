@@ -35,7 +35,7 @@ export default function Footer() {
                 {[
                   {
                     title:
-                      "Địa chỉ: 34A Nguyễn Đình Chiểu, p. Hàm Tiến, tp. Phan Thiết",
+                      "Địa chỉ: 143 Nguyễn Đình Chiểu, p. Hàm Tiến, tp. Phan Thiết",
                     icon: <LocationOn />,
                   },
                   { title: "Số điện thoại: 0393 934 534", icon: <Phone /> },
