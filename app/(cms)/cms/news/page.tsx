@@ -36,7 +36,7 @@ const posts: BlogPost[] = [
     title: "Kinh nghiệm du lịch Mũi Né tự túc 3 ngày 2 đêm",
     excerpt: "Tổng hợp địa điểm ăn chơi, check-in sống ảo cực chất...",
     category: "Cẩm Nang",
-    author: "Minh Hy",
+    author: "Bin Bon",
     authorAvatar:
       "https://ui-avatars.com/api/?name=Minh+Hy&background=0D8ABC&color=fff",
     views: "12.5k",
@@ -82,7 +82,7 @@ const posts: BlogPost[] = [
     title: "Săn vé máy bay giá rẻ đi Đà Lạt tháng 11",
     excerpt: "Hướng dẫn cách săn vé máy bay giá rẻ ngắm hoa dã quỳ...",
     category: "Khuyến Mãi",
-    author: "Minh Hy",
+    author: "Bin Bon",
     authorAvatar:
       "https://ui-avatars.com/api/?name=Minh+Hy&background=0D8ABC&color=fff",
     views: "3.2k",
@@ -120,7 +120,7 @@ export default function BlogManagement() {
           <nav className="flex items-center text-sm text-slate-500">
             <Link
               href="/cms/dashboard"
-              className="hover:text-[#13daec] transition-colors"
+              className="hover:text-[#C72D6B] transition-colors"
             >
               Trang chủ
             </Link>
@@ -140,7 +140,7 @@ export default function BlogManagement() {
             </div>
             <Link
               href="/cms/news/create"
-              className="flex items-center gap-2 bg-[#13daec] hover:bg-[#0fbccb] text-white px-5 py-2.5 rounded-lg font-bold text-sm transition-colors shadow-sm shadow-sky-200"
+              className="flex items-center gap-2 bg-[#C72D6B] hover:bg-[#A7245B] text-white px-5 py-2.5 rounded-lg font-bold text-sm transition-colors shadow-sm shadow-pink-200"
             >
               <span>Viết Bài Mới</span>
               <Add fontSize="small" />
@@ -160,7 +160,7 @@ export default function BlogManagement() {
                 <Search fontSize="small" />
               </div>
               <input
-                className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg text-sm text-slate-900 focus:ring-2 focus:ring-[#13daec]/50 focus:border-[#13daec] outline-none transition-all placeholder:text-slate-400"
+                className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg text-sm text-slate-900 focus:ring-2 focus:ring-[#C72D6B]/50 focus:border-[#C72D6B] outline-none transition-all placeholder:text-slate-400"
                 placeholder="Tìm kiếm bài viết..."
                 type="text"
               />
@@ -170,7 +170,7 @@ export default function BlogManagement() {
             <div className="flex w-full md:w-auto gap-3 overflow-x-auto pb-1 md:pb-0 no-scrollbar">
               {/* Filter: Category */}
               <div className="relative min-w-[150px]">
-                <select className="w-full appearance-none pl-4 pr-10 py-2.5 bg-white border border-slate-200 text-slate-700 rounded-lg text-sm focus:ring-2 focus:ring-[#13daec] outline-none cursor-pointer">
+                <select className="w-full appearance-none pl-4 pr-10 py-2.5 bg-white border border-slate-200 text-slate-700 rounded-lg text-sm focus:ring-2 focus:ring-[#C72D6B] outline-none cursor-pointer">
                   <option value="">Danh mục</option>
                   <option value="cam-nang">Cẩm Nang</option>
                   <option value="review">Review</option>
@@ -183,7 +183,7 @@ export default function BlogManagement() {
 
               {/* Filter: Status */}
               <div className="relative min-w-[150px]">
-                <select className="w-full appearance-none pl-4 pr-10 py-2.5 bg-white border border-slate-200 text-slate-700 rounded-lg text-sm focus:ring-2 focus:ring-[#13daec] outline-none cursor-pointer">
+                <select className="w-full appearance-none pl-4 pr-10 py-2.5 bg-white border border-slate-200 text-slate-700 rounded-lg text-sm focus:ring-2 focus:ring-[#C72D6B] outline-none cursor-pointer">
                   <option value="">Trạng thái</option>
                   <option value="published">Đã đăng</option>
                   <option value="draft">Bản nháp</option>
@@ -212,7 +212,7 @@ export default function BlogManagement() {
                     <th className="p-4 w-12 text-center">
                       <input
                         type="checkbox"
-                        className="w-4 h-4 text-[#13daec] bg-white border-slate-300 rounded focus:ring-[#13daec]"
+                        className="w-4 h-4 text-[#C72D6B] bg-white border-slate-300 rounded focus:ring-[#C72D6B]"
                       />
                     </th>
                     <th className="p-4 text-xs font-bold text-slate-500 uppercase tracking-wider">
@@ -244,7 +244,7 @@ export default function BlogManagement() {
                       <td className="p-4 text-center">
                         <input
                           type="checkbox"
-                          className="w-4 h-4 text-[#13daec] bg-white border-slate-300 rounded focus:ring-[#13daec]"
+                          className="w-4 h-4 text-[#C72D6B] bg-white border-slate-300 rounded focus:ring-[#C72D6B]"
                         />
                       </td>
 
@@ -261,7 +261,7 @@ export default function BlogManagement() {
                           <div className="max-w-xs">
                             <Link
                               href={`/cms/news/${post.id}/edit`}
-                              className="font-bold text-slate-900 text-sm hover:text-[#13daec] line-clamp-1 transition-colors"
+                              className="font-bold text-slate-900 text-sm hover:text-[#C72D6B] line-clamp-1 transition-colors"
                             >
                               {post.title}
                             </Link>
@@ -305,8 +305,8 @@ export default function BlogManagement() {
                             post.statusColor === "green"
                               ? "bg-green-50 text-green-700 border-green-200"
                               : post.statusColor === "gray"
-                              ? "bg-slate-100 text-slate-700 border-slate-200"
-                              : "bg-red-50 text-red-700 border-red-200"
+                                ? "bg-slate-100 text-slate-700 border-slate-200"
+                                : "bg-red-50 text-red-700 border-red-200"
                           }`}
                         >
                           <span
@@ -314,8 +314,8 @@ export default function BlogManagement() {
                               post.statusColor === "green"
                                 ? "bg-green-500"
                                 : post.statusColor === "gray"
-                                ? "bg-slate-500"
-                                : "bg-red-500"
+                                  ? "bg-slate-500"
+                                  : "bg-red-500"
                             }`}
                           ></span>
                           {post.statusText}
@@ -326,7 +326,7 @@ export default function BlogManagement() {
                       <td className="p-4 text-right">
                         <div className="flex items-center justify-end gap-2">
                           <button
-                            className="p-1.5 text-slate-400 hover:text-[#13daec] hover:bg-cyan-50 rounded-md transition-colors"
+                            className="p-1.5 text-slate-400 hover:text-[#C72D6B] hover:bg-pink-50 rounded-md transition-colors"
                             title="Xem"
                           >
                             <Visibility fontSize="small" />
@@ -367,7 +367,7 @@ export default function BlogManagement() {
                 >
                   <ChevronLeft fontSize="small" />
                 </button>
-                <button className="w-8 h-8 rounded-lg bg-[#13daec] text-white text-sm font-bold flex items-center justify-center shadow-sm shadow-cyan-200">
+                <button className="w-8 h-8 rounded-lg bg-[#C72D6B] text-white text-sm font-bold flex items-center justify-center shadow-sm shadow-pink-200">
                   1
                 </button>
                 <button className="w-8 h-8 rounded-lg text-slate-600 hover:bg-slate-100 text-sm font-medium flex items-center justify-center transition-colors">

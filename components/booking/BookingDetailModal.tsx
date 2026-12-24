@@ -34,7 +34,7 @@ export default function BookingDetailModal({
             <h3 className="text-xl font-bold text-slate-900">
               Chi Tiết Đặt Chỗ
             </h3>
-            <span className="px-2.5 py-0.5 bg-blue-50 text-[#13a4ec] text-xs font-bold rounded-full">
+            <span className="px-2.5 py-0.5 bg-pink-50 text-[#E94884] text-xs font-bold rounded-full">
               #BK-8492
             </span>
           </div>
@@ -54,7 +54,7 @@ export default function BookingDetailModal({
               <h4 className="text-xs font-bold uppercase tracking-wider text-gray-500 mb-4 flex items-center gap-2">
                 <Person fontSize="small" /> Thông Tin Khách Hàng
               </h4>
-              <div className="bg-[#f6f7f8] p-4 rounded-xl space-y-3">
+              <div className="bg-[#FDF8FA] p-4 rounded-xl space-y-3">
                 <div className="flex justify-between">
                   <span className="text-sm text-gray-500">Họ tên</span>
                   <span className="text-sm font-semibold text-slate-900">
@@ -81,7 +81,7 @@ export default function BookingDetailModal({
               <h4 className="text-xs font-bold uppercase tracking-wider text-gray-500 mb-4 flex items-center gap-2">
                 <EventNote fontSize="small" /> Thông Tin Dịch Vụ
               </h4>
-              <div className="bg-[#f6f7f8] p-4 rounded-xl space-y-3">
+              <div className="bg-[#FDF8FA] p-4 rounded-xl space-y-3">
                 <div className="flex justify-between">
                   <span className="text-sm text-gray-500">Dịch vụ</span>
                   <span className="text-sm font-semibold text-slate-900">
@@ -90,7 +90,7 @@ export default function BookingDetailModal({
                 </div>
                 <div className="flex justify-between items-center">
                   <span className="text-sm text-gray-500">Loại hình</span>
-                  <span className="inline-flex items-center gap-1 text-xs font-bold text-[#13a4ec]">
+                  <span className="inline-flex items-center gap-1 text-xs font-bold text-[#E94884]">
                     <Map style={{ fontSize: 14 }} /> TOUR DU LỊCH
                   </span>
                 </div>
@@ -108,7 +108,7 @@ export default function BookingDetailModal({
               <h4 className="text-xs font-bold uppercase tracking-wider text-gray-500 mb-4 flex items-center gap-2">
                 <Payments fontSize="small" /> Chi Tiết Thanh Toán
               </h4>
-              <div className="bg-[#f6f7f8] p-4 rounded-xl space-y-2">
+              <div className="bg-[#FDF8FA] p-4 rounded-xl space-y-2">
                 <div className="flex justify-between">
                   <span className="text-sm text-gray-500">
                     Giá gốc (x1 Người lớn)
@@ -129,7 +129,7 @@ export default function BookingDetailModal({
                   <span className="text-base font-bold text-slate-900">
                     Tổng cộng
                   </span>
-                  <span className="text-base font-bold text-[#13a4ec]">
+                  <span className="text-base font-bold text-[#E94884]">
                     5.500.000 đ
                   </span>
                 </div>
@@ -142,7 +142,7 @@ export default function BookingDetailModal({
                 <Settings fontSize="small" /> Trạng Thái Đơn
               </h4>
               <div className="space-y-4">
-                <select className="w-full rounded-lg border-gray-200 bg-white text-sm text-slate-900 focus:ring-[#13a4ec] focus:border-[#13a4ec] outline-none p-2.5 border">
+                <select className="w-full rounded-lg border-gray-200 bg-white text-sm text-slate-900 focus:ring-[#E94884] focus:border-[#E94884] outline-none p-2.5 border">
                   <option value="pending">Chờ xử lý</option>
                   <option value="confirmed" selected>
                     Đã xác nhận
@@ -165,7 +165,7 @@ export default function BookingDetailModal({
             </h4>
             <div className="border border-gray-100 rounded-xl overflow-hidden">
               <table className="w-full text-left">
-                <thead className="bg-[#f6f7f8]">
+                <thead className="bg-[#FDF8FA]">
                   <tr>
                     <th className="p-3 text-[10px] font-bold text-gray-400 uppercase">
                       Thời gian
@@ -206,7 +206,7 @@ export default function BookingDetailModal({
         </div>
 
         {/* --- FOOTER (Actions) --- */}
-        <div className="flex flex-end items-center justify-end gap-4 px-6 py-4 border-t border-gray-200 bg-[#f6f7f8] rounded-b-2xl">
+        <div className="flex flex-end items-center justify-end gap-4 px-6 py-4 border-t border-gray-200 bg-[#FDF8FA] rounded-b-2xl">
          
           <div className="flex gap-2">
             <button
@@ -215,7 +215,7 @@ export default function BookingDetailModal({
             >
               Hủy
             </button>
-            <button className="flex items-center justify-center rounded-lg h-10 px-6 bg-[#13a4ec] text-white text-sm font-bold hover:bg-[#0b8acb] transition-all shadow-md">
+            <button className="flex items-center justify-center rounded-lg h-10 px-6 bg-[#E94884] text-white text-sm font-bold hover:bg-[#A7245B] transition-all shadow-md">
               Lưu Thay Đổi
             </button>
           </div>

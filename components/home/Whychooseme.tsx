@@ -1,8 +1,5 @@
 /* eslint-disable @next/next/no-img-element */
-import {
-  Groups,
-  Public,
-} from "@mui/icons-material";
+import { Groups, Public } from "@mui/icons-material";
 
 interface FeatureProps {
   image: string;
@@ -11,8 +8,8 @@ interface FeatureProps {
 }
 
 const topFeatures: FeatureProps[] = [
-    {
-      image: "/dat-xe.png",
+  {
+    image: "/dat-xe.png",
     title: "Đặt Xe Dễ Dàng",
     description:
       "Quy trình đặt xe đơn giản, nhanh chóng, giúp bạn hoàn tất chỉ trong vài bước.",
@@ -39,7 +36,7 @@ const topFeatures: FeatureProps[] = [
 
 export default function WhyChooseUs() {
   return (
-    <section className="bg-[#EBF6FA] py-8 overflow-hidden">
+    <section className="bg-[#FCE6EA] py-8 overflow-hidden">
       <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8  border-b border-gray-100 pb-12">
           {topFeatures.map((feature, index) => (
@@ -104,14 +101,14 @@ export default function WhyChooseUs() {
 
           {/* CỘT PHẢI: NỘI DUNG TEXT */}
           <div className="lg:pl-10">
-            <span className="font-script text-2xl text-[#1CA8CB] mb-2 block">
-              Minh Hy Travels
+            <span className="font-script text-2xl text-[#D83875] mb-2 block">
+              Bin Bon Travels
             </span>
             <h2 className="text-3xl md:text-4xl font-bold text-gray-800 mb-6 leading-tight">
-              Dịch Vụ Thuê Xe Du Lịch Uy Tín - Giá Cạnh Tranh | Minh Hy Travels
+              Dịch Vụ Thuê Xe Du Lịch Uy Tín - Giá Cạnh Tranh | Bin Bon Travels
             </h2>
             <p className="text-gray-500 mb-8 leading-relaxed text-justify">
-              Minh Hy Travels tự hào là đơn vị hàng đầu trong việc cung cấp dịch
+              Bin Bon Travels tự hào là đơn vị hàng đầu trong việc cung cấp dịch
               vụ thuê xe du lịch và tổ chức các tour tham quan tại Phan Thiết,
               Bình Thuận. Với đội ngũ tài xế chuyên nghiệp và các dòng xe đa
               dạng từ 4, 7, 16 chỗ, Limousine, đến Carnival, chúng tôi cam kết
@@ -124,7 +121,7 @@ export default function WhyChooseUs() {
             {/* Feature List nhỏ */}
             <div className="space-y-6 mb-8">
               <div className="flex gap-4">
-                <div className="w-12 h-12 rounded-full bg-[#1CA8CB] text-white flex items-center justify-center shrink-0 shadow-md">
+                <div className="w-12 h-12 rounded-full bg-[#D83875] text-white flex items-center justify-center shrink-0 shadow-md">
                   <Groups />
                 </div>
                 <div>
@@ -140,7 +137,7 @@ export default function WhyChooseUs() {
               </div>
 
               <div className="flex gap-4">
-                <div className="w-12 h-12 rounded-full bg-[#1CA8CB] text-white flex items-center justify-center shrink-0 shadow-md">
+                <div className="w-12 h-12 rounded-full bg-[#D83875] text-white flex items-center justify-center shrink-0 shadow-md">
                   <Public />
                 </div>
                 <div>
@@ -148,7 +145,7 @@ export default function WhyChooseUs() {
                     Có Mặt Khắp Nơi:
                   </h4>
                   <p className="text-gray-500 text-sm mt-1">
-                    Minh Hy Travels sẽ là bạn đồng hành cùng Quý khách trên mọi
+                    Bin Bon Travels sẽ là bạn đồng hành cùng Quý khách trên mọi
                     nẻo đường, mang đến trải nghiệm tuyệt vời ở mọi nơi bạn đến.
                   </p>
                 </div>

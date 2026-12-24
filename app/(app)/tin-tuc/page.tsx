@@ -99,14 +99,14 @@ export default function TinTucPage() {
   const [activeCategory, setActiveCategory] = useState("Tất Cả");
 
   return (
-    <div className="min-h-screen bg-[#f6f8f8] font-sans text-slate-900">
+    <div className="min-h-screen bg-[#FDF8FA] font-sans text-slate-900">
       <main className="w-full max-w-[1440px] mx-auto px-4 md:px-10 py-8 flex flex-col gap-10">
         {/* --- Hero Section: Bài Viết Nổi Bật --- */}
         <section className="w-full">
           <div className="grid lg:grid-cols-2 gap-8 items-center bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
             {/* Nội dung Text */}
             <div className="order-2 lg:order-1 flex flex-col gap-6 items-start">
-              <div className="inline-flex px-3 py-1 rounded-full bg-[#13daec]/10 text-[#0fb6c5] text-xs font-bold uppercase tracking-wide">
+              <div className="inline-flex px-3 py-1 rounded-full bg-[#C72D6B]/10 text-[#A7245B] text-xs font-bold uppercase tracking-wide">
                 Bài Viết Nổi Bật
               </div>
               <h1 className="text-3xl md:text-5xl font-black leading-[1.1] tracking-tight text-slate-900">
@@ -118,7 +118,7 @@ export default function TinTucPage() {
                 tiết của chúng tôi về hòn đảo nổi tiếng nhất Indonesia.
               </p>
               <div className="flex flex-wrap gap-4 items-center pt-2">
-                <a href="/tin-tuc/10-vien-ngoc-an-tai-tokyo-ban-khong-tim-thay-trong-sach-huong-dan" className="h-12 px-6 rounded-lg bg-[#13daec] text-[#111718] font-bold text-base hover:shadow-lg hover:shadow-[#13daec]/20 transition-all flex items-center gap-2 group">
+                <a href="/tin-tuc/10-vien-ngoc-an-tai-tokyo-ban-khong-tim-thay-trong-sach-huong-dan" className="h-12 px-6 rounded-lg bg-[#C72D6B] text-[#2E1422] font-bold text-base hover:shadow-lg hover:shadow-[#C72D6B]/20 transition-all flex items-center gap-2 group">
                   Đọc Tiếp
                   <ArrowForward className="transition-transform group-hover:translate-x-1 text-lg" />
                 </a>
@@ -153,7 +153,7 @@ export default function TinTucPage() {
                 onClick={() => setActiveCategory(cat)}
                 className={`whitespace-nowrap h-9 px-4 rounded-lg text-sm font-bold transition-colors ${
                   activeCategory === cat
-                    ? "bg-[#13daec] text-[#111718] shadow-sm"
+                    ? "bg-[#C72D6B] text-[#2E1422] shadow-sm"
                     : "bg-white border border-gray-200 text-slate-600 hover:bg-gray-50 font-medium"
                 }`}
               >
@@ -172,7 +172,7 @@ export default function TinTucPage() {
             >
               {/* Ảnh bài viết */}
               <div className="relative w-full aspect-[4/3] overflow-hidden">
-                <div className="absolute top-3 left-3 z-10 bg-white/90 backdrop-blur text-[#0fb6c5] px-2.5 py-1 rounded-md text-xs font-bold shadow-sm uppercase tracking-wider">
+                <div className="absolute top-3 left-3 z-10 bg-white/90 backdrop-blur text-[#A7245B] px-2.5 py-1 rounded-md text-xs font-bold shadow-sm uppercase tracking-wider">
                   {article.category}
                 </div>
                 <img
@@ -187,14 +187,14 @@ export default function TinTucPage() {
                 <div className="flex items-center gap-2 text-xs text-slate-400 font-medium">
                   <CalendarToday style={{ fontSize: 14 }} /> {article.date}
                 </div>
-                <h3 className="text-slate-900 text-xl font-bold leading-tight group-hover:text-[#0fb6c5] transition-colors line-clamp-2">
+                <h3 className="text-slate-900 text-xl font-bold leading-tight group-hover:text-[#A7245B] transition-colors line-clamp-2">
                   {article.title}
                 </h3>
                 <p className="text-slate-500 text-sm line-clamp-3 leading-relaxed">
                   {article.excerpt}
                 </p>
                 <div className="mt-auto pt-4">
-                  <a href={`/tin-tuc/${article.slug}`} className="inline-flex items-center gap-1 text-sm font-bold text-[#0fb6c5] group-hover:gap-2 transition-all">
+                  <a href={`/tin-tuc/${article.slug}`} className="inline-flex items-center gap-1 text-sm font-bold text-[#A7245B] group-hover:gap-2 transition-all">
                     Đọc Bài Viết <ArrowForward style={{ fontSize: 16 }} />
                   </a>
                 </div>
@@ -213,7 +213,7 @@ export default function TinTucPage() {
               </span>
             </button>
 
-            <button className="flex size-10 items-center justify-center rounded-full bg-[#13daec] text-[#111718] text-sm font-bold shadow-md shadow-[#13daec]/30">
+            <button className="flex size-10 items-center justify-center rounded-full bg-[#C72D6B] text-[#2E1422] text-sm font-bold shadow-md shadow-[#C72D6B]/30">
               1
             </button>
             <button className="flex size-10 items-center justify-center rounded-full text-slate-600 hover:bg-gray-100 text-sm font-medium transition-colors">

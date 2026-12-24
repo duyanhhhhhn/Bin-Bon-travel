@@ -9,7 +9,7 @@ import {
   AccessTime,
   LocalGasStation,
 } from "@mui/icons-material";
-import { vehicles } from "@/app/data/vehicles"; 
+import { vehicles } from "@/app/data/vehicles";
 
 interface PageProps {
   params: Promise<{
@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: PageProps) {
   }
 
   return {
-    title: `${vehicle.title} | Minh Hy Travels`,
+    title: `${vehicle.title} | Bin Bon Travels`,
     description: vehicle.description,
     openGraph: {
       images: [vehicle.heroImage],
@@ -55,7 +55,7 @@ export default async function VehicleDetailPage({ params }: PageProps) {
   };
 
   return (
-    <main className="bg-[#f6f7f8] min-h-screen font-sans text-slate-800 pb-20">
+    <main className="bg-[#FDF8FA] min-h-screen font-sans text-slate-800 pb-20">
       <section className="relative h-[50vh] min-h-[400px] w-full">
         <div className="absolute inset-0">
           <img
@@ -68,12 +68,12 @@ export default async function VehicleDetailPage({ params }: PageProps) {
 
         <div className="absolute inset-0 flex items-end pb-12 md:pb-20">
           <div className="max-w-5xl mx-auto px-4 w-full">
-            <span className="inline-block py-1 px-3 rounded bg-[#0EA5E9] text-white text-xs font-bold uppercase tracking-wider mb-4">
+            <span className="inline-block py-1 px-3 rounded bg-[#D83875] text-white text-xs font-bold uppercase tracking-wider mb-4">
               {vehicle.type === "tour"
                 ? "Tour Trải Nghiệm"
                 : vehicle.type === "motorbike"
-                ? "Xe Máy Tự Lái"
-                : "Dịch Vụ Xe Riêng"}
+                  ? "Xe Máy Tự Lái"
+                  : "Dịch Vụ Xe Riêng"}
             </span>
             <h1 className="text-3xl md:text-5xl font-extrabold text-white mb-4 leading-tight drop-shadow-md">
               {vehicle.title}
@@ -90,7 +90,7 @@ export default async function VehicleDetailPage({ params }: PageProps) {
           <div className="lg:col-span-2 space-y-8">
             <div className="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-100">
               <h2 className="text-xl font-bold text-slate-900 mb-6 flex items-center gap-2">
-                <CheckCircle className="text-[#0EA5E9]" /> Tiện Ích & Dịch Vụ
+                <CheckCircle className="text-[#D83875]" /> Tiện Ích & Dịch Vụ
               </h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 {vehicle.features.map((feature, index) => (
@@ -98,7 +98,7 @@ export default async function VehicleDetailPage({ params }: PageProps) {
                     key={index}
                     className="flex items-center gap-3 p-3 bg-slate-50 rounded-lg"
                   >
-                    <div className="w-2 h-2 rounded-full bg-[#0EA5E9]"></div>
+                    <div className="w-2 h-2 rounded-full bg-[#D83875]"></div>
                     <span className="text-slate-700 font-medium">
                       {feature}
                     </span>
@@ -125,7 +125,7 @@ export default async function VehicleDetailPage({ params }: PageProps) {
                     {vehicle.pricing.map((item, idx) => (
                       <tr
                         key={idx}
-                        className="hover:bg-sky-50 transition-colors"
+                        className="hover:bg-pink-50 transition-colors"
                       >
                         <td className="px-6 py-4">
                           <p className="font-bold text-slate-800 text-base">
@@ -179,7 +179,7 @@ export default async function VehicleDetailPage({ params }: PageProps) {
 
           <div className="lg:col-span-1">
             <div className="sticky top-24 space-y-6">
-              <div className="bg-white p-6 rounded-2xl shadow-lg border-t-4 border-[#0EA5E9]">
+              <div className="bg-white p-6 rounded-2xl shadow-lg border-t-4 border-[#D83875]">
                 <h3 className="text-lg font-bold text-slate-900 mb-2">
                   Đặt Dịch Vụ Này
                 </h3>
@@ -190,36 +190,36 @@ export default async function VehicleDetailPage({ params }: PageProps) {
                 <div className="space-y-3">
                   <a
                     href="tel:0393934534"
-                    className="flex items-center justify-center gap-2 w-full bg-[#0EA5E9] hover:bg-sky-600 text-white font-bold py-3 rounded-xl shadow-lg shadow-sky-200 transition-all active:scale-95"
+                    className="flex items-center justify-center gap-2 w-full bg-[#D83875] hover:bg-pink-600 text-white font-bold py-3 rounded-xl shadow-lg shadow-pink-200 transition-all active:scale-95"
                   >
-                    <Call /> Gọi 0393 934 534
+                    <Call /> Gọi 0945474264
                   </a>
                   <a
                     href="https://zalo.me/0393934534"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center justify-center gap-2 w-full bg-white border-2 border-[#0EA5E9] text-[#0EA5E9] font-bold py-3 rounded-xl hover:bg-sky-50 transition-all active:scale-95"
+                    className="flex items-center justify-center gap-2 w-full bg-white border-2 border-[#D83875] text-[#D83875] font-bold py-3 rounded-xl hover:bg-pink-50 transition-all active:scale-95"
                   >
                     <Chat /> Chat Zalo
                   </a>
                 </div>
               </div>
 
-              <div className="bg-[#F0F9FF] p-6 rounded-2xl border border-sky-100">
+              <div className="bg-[#FDF2F6] p-6 rounded-2xl border border-pink-100">
                 <h3 className="text-sm font-bold text-slate-900 mb-4 uppercase tracking-wide">
-                  Cam Kết Của Minh Hy
+                  Cam Kết Của Bin Bon
                 </h3>
                 <ul className="space-y-4">
                   <li className="flex gap-3 text-sm text-slate-600">
-                    <DirectionsCar className="text-[#0EA5E9] shrink-0" />
+                    <DirectionsCar className="text-[#D83875] shrink-0" />
                     <span>Xe đời mới, sạch sẽ, máy lạnh mát sâu.</span>
                   </li>
                   <li className="flex gap-3 text-sm text-slate-600">
-                    <AccessTime className="text-[#0EA5E9] shrink-0" />
+                    <AccessTime className="text-[#D83875] shrink-0" />
                     <span>Đón khách đúng giờ, lái xe an toàn.</span>
                   </li>
                   <li className="flex gap-3 text-sm text-slate-600">
-                    <LocalGasStation className="text-[#0EA5E9] shrink-0" />
+                    <LocalGasStation className="text-[#D83875] shrink-0" />
                     <span>Giá trọn gói, không phát sinh chi phí ẩn.</span>
                   </li>
                 </ul>

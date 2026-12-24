@@ -13,7 +13,7 @@ import Link from "next/link";
 
 export default function SettingsPage() {
   const [avatar, setAvatar] = useState<string>(
-    "https://ui-avatars.com/api/?name=Minh+Hy&background=0D8ABC&color=fff&size=128"
+    "https://ui-avatars.com/api/?name=Minh+Hy&background=0D8ABC&color=fff&size=128",
   );
 
   const handleAvatarChange = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -29,14 +29,14 @@ export default function SettingsPage() {
           <nav className="flex items-center text-xs text-slate-500">
             <Link
               href="/cms/dashboard"
-              className="hover:text-[#13daec] transition-colors"
+              className="hover:text-[#C72D6B] transition-colors"
             >
               CMS
             </Link>
             <span className="mx-2 text-slate-300">/</span>
             <Link
               href="/cms/settings"
-              className="hover:text-[#13daec] transition-colors"
+              className="hover:text-[#C72D6B] transition-colors"
             >
               Cài Đặt Tài Khoản
             </Link>
@@ -51,7 +51,6 @@ export default function SettingsPage() {
                 Quản lý thông tin cá nhân và bảo mật tài khoản của bạn.
               </p>
             </div>
-           
           </div>
         </div>
       </header>
@@ -71,7 +70,7 @@ export default function SettingsPage() {
                     />
                   </div>
                   <label className="absolute bottom-0 right-0 bg-white border border-slate-200 p-2 rounded-full shadow-md cursor-pointer hover:bg-slate-50 transition-colors group-hover:scale-110">
-                    <CloudUpload className="text-[#13daec]" fontSize="small" />
+                    <CloudUpload className="text-[#C72D6B]" fontSize="small" />
                     <input
                       type="file"
                       className="hidden"
@@ -80,7 +79,7 @@ export default function SettingsPage() {
                     />
                   </label>
                 </div>
-                <h3 className="text-xl font-bold text-slate-900">Minh Hy</h3>
+                <h3 className="text-xl font-bold text-slate-900">Bin Bon</h3>
                 <p className="text-sm text-slate-500">Super Admin</p>
                 <div className="mt-4 flex gap-2">
                   <span className="px-3 py-1 bg-green-50 text-green-700 text-xs font-bold rounded-full flex items-center gap-1 border border-green-200">
@@ -95,8 +94,8 @@ export default function SettingsPage() {
                     <Badge style={{ fontSize: 16 }} /> Họ và tên
                   </label>
                   <input
-                    className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 text-slate-900 rounded-lg text-sm focus:bg-white focus:ring-2 focus:ring-[#13daec] focus:border-transparent outline-none transition-all"
-                    defaultValue="Nguyễn Minh Hy"
+                    className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 text-slate-900 rounded-lg text-sm focus:bg-white focus:ring-2 focus:ring-[#C72D6B] focus:border-transparent outline-none transition-all"
+                    defaultValue="Nguyễn Bin Bon"
                     type="text"
                   />
                 </div>
@@ -121,7 +120,7 @@ export default function SettingsPage() {
                     <Phone style={{ fontSize: 16 }} /> Số điện thoại
                   </label>
                   <input
-                    className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 text-slate-900 rounded-lg text-sm focus:bg-white focus:ring-2 focus:ring-[#13daec] focus:border-transparent outline-none transition-all"
+                    className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 text-slate-900 rounded-lg text-sm focus:bg-white focus:ring-2 focus:ring-[#C72D6B] focus:border-transparent outline-none transition-all"
                     defaultValue="0909 123 456"
                     type="tel"
                   />
@@ -132,7 +131,7 @@ export default function SettingsPage() {
                     Giới thiệu
                   </label>
                   <textarea
-                    className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 text-slate-900 rounded-lg text-sm focus:bg-white focus:ring-2 focus:ring-[#13daec] focus:border-transparent outline-none transition-all resize-none"
+                    className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 text-slate-900 rounded-lg text-sm focus:bg-white focus:ring-2 focus:ring-[#C72D6B] focus:border-transparent outline-none transition-all resize-none"
                     rows={4}
                     defaultValue="Quản trị viên hệ thống TravelCMS. Yêu thích du lịch và công nghệ."
                   ></textarea>
@@ -158,7 +157,7 @@ export default function SettingsPage() {
                       Mật khẩu hiện tại
                     </label>
                     <input
-                      className="w-full px-4 py-2.5 bg-white border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-[#13daec] outline-none"
+                      className="w-full px-4 py-2.5 bg-white border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-[#C72D6B] outline-none"
                       type="password"
                       placeholder="••••••••"
                     />
@@ -169,7 +168,7 @@ export default function SettingsPage() {
                       Mật khẩu mới
                     </label>
                     <input
-                      className="w-full px-4 py-2.5 bg-white border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-[#13daec] outline-none"
+                      className="w-full px-4 py-2.5 bg-white border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-[#C72D6B] outline-none"
                       type="password"
                       placeholder="••••••••"
                     />
@@ -180,18 +179,18 @@ export default function SettingsPage() {
                       Xác nhận mật khẩu mới
                     </label>
                     <input
-                      className="w-full px-4 py-2.5 bg-white border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-[#13daec] outline-none"
+                      className="w-full px-4 py-2.5 bg-white border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-[#C72D6B] outline-none"
                       type="password"
                       placeholder="••••••••"
                     />
                   </div>
                 </div>
 
-                <div className="mt-6 bg-blue-50 border border-blue-100 rounded-lg p-4">
-                  <h4 className="text-sm font-bold text-blue-800 mb-2">
+                <div className="mt-6 bg-pink-50 border border-pink-100 rounded-lg p-4">
+                  <h4 className="text-sm font-bold text-pink-800 mb-2">
                     Yêu cầu mật khẩu
                   </h4>
-                  <ul className="text-xs text-blue-700 space-y-1 list-disc pl-4">
+                  <ul className="text-xs text-pink-700 space-y-1 list-disc pl-4">
                     <li>Ít nhất 8 ký tự</li>
                     <li>Bao gồm ít nhất một chữ in hoa</li>
                     <li>Bao gồm ít nhất một số hoặc ký tự đặc biệt</li>
@@ -199,8 +198,6 @@ export default function SettingsPage() {
                 </div>
               </div>
             </section>
-
-           
           </div>
         </div>
       </div>

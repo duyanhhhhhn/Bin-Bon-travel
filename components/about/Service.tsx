@@ -10,7 +10,7 @@ export default function Service() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
           {/* Service 1 */}
           <div className="bg-white p-6 rounded-xl text-center shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all group">
-            <DirectionsCar className="text-[#0EA5E9] text-5xl mb-4 group-hover:scale-110 transition-transform" />
+            <DirectionsCar className="text-[#D83875] text-5xl mb-4 group-hover:scale-110 transition-transform" />
             <h3 className="font-bold text-lg mb-2">Thuê Xe Có Tài</h3>
             <p className="text-sm text-slate-500">4 - 45 Chỗ & Limousine</p>
           </div>

@@ -91,7 +91,7 @@ const tours: Tour[] = [
       "https://images.unsplash.com/photo-1528127269322-539801943592?q=80&w=800&auto=format&fit=crop",
     slug: "tay-bac-sapa-lua-chin",
     badge: "Xu Hướng",
-    badgeColor: "bg-blue-500 text-white",
+    badgeColor: "bg-pink-500 text-white",
     location: "VIỆT NAM",
     title: "Tây Bắc: Sapa Mùa Lúa Chín",
     rating: 4.6,
@@ -159,7 +159,7 @@ export default function TourListingPage() {
               </button>
 
               <div className="flex items-center gap-2">
-                <button className="w-8 h-8 flex items-center justify-center rounded-lg bg-blue-500 text-white text-sm font-bold">
+                <button className="w-8 h-8 flex items-center justify-center rounded-lg bg-pink-500 text-white text-sm font-bold">
                   1
                 </button>
                 <button className="w-8 h-8 flex items-center justify-center rounded-lg text-slate-500 hover:bg-slate-100 text-sm font-medium">

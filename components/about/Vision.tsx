@@ -9,7 +9,7 @@ export default function Vision() {
       <div className="max-w-[1440px] mx-auto px-4 md:px-8">
         {/* Header Section */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <span className="text-[#1C4ED8] font-bold tracking-widest uppercase text-sm mb-2 block">
+          <span className="text-[#851A4B] font-bold tracking-widest uppercase text-sm mb-2 block">
             Kim chỉ nam hoạt động
           </span>
           <h2 className="text-3xl md:text-5xl font-bold text-slate-900 mb-4 leading-tight">
@@ -24,13 +24,13 @@ export default function Vision() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
           {/* CỘT 1: GIÁ TRỊ CỐT LÕI (Thấp nhất - Nền tảng) */}
           {/* md:mt-24 để đẩy xuống thấp nhất */}
-          <div className="md:mt-36 bg-[#F9F8F6] p-8 rounded-[2rem] border border-[#1C4ED8] shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 relative group">
+          <div className="md:mt-36 bg-[#F9F8F6] p-8 rounded-[2rem] border border-[#851A4B] shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 relative group">
             {/* Decor Icon Background */}
             <div className="absolute top-0 right-0 p-8 opacity-10 group-hover:opacity-20 transition-opacity">
-              <Diamond style={{ fontSize: 100 }} className="text-[#1C4ED8]" />
+              <Diamond style={{ fontSize: 100 }} className="text-[#851A4B]" />
             </div>
 
-            <div className="w-14 h-14 bg-white text-[#1C4ED8] rounded-2xl flex items-center justify-center mb-6 shadow-sm">
+            <div className="w-14 h-14 bg-white text-[#851A4B] rounded-2xl flex items-center justify-center mb-6 shadow-sm">
               <Diamond fontSize="large" />
             </div>
 
@@ -38,13 +38,13 @@ export default function Vision() {
               1. Giá Trị Cốt Lõi
             </h3>
             <p className="text-slate-600 mb-6 text-sm">
-              Là gốc rễ tạo nên uy tín của Minh Hy Travels.
+              Là gốc rễ tạo nên uy tín của Bin Bon Travels.
             </p>
 
             <ul className="space-y-3 relative z-10 bg-white p-5 rounded-xl shadow-sm">
               <li className="flex items-start gap-3">
                 <CheckCircle
-                  className="text-[#1C4ED8] mt-0.5 shrink-0"
+                  className="text-[#851A4B] mt-0.5 shrink-0"
                   fontSize="small"
                 />
                 <span className="text-slate-700 text-sm">
@@ -53,7 +53,7 @@ export default function Vision() {
               </li>
               <li className="flex items-start gap-3">
                 <CheckCircle
-                  className="text-[#1C4ED8] mt-0.5 shrink-0"
+                  className="text-[#851A4B] mt-0.5 shrink-0"
                   fontSize="small"
                 />
                 <span className="text-slate-700 text-sm">
@@ -63,7 +63,7 @@ export default function Vision() {
               </li>
               <li className="flex items-start gap-3">
                 <CheckCircle
-                  className="text-[#1C4ED8] mt-0.5 shrink-0"
+                  className="text-[#851A4B] mt-0.5 shrink-0"
                   fontSize="small"
                 />
                 <span className="text-slate-700 text-sm">
@@ -75,12 +75,12 @@ export default function Vision() {
 
           {/* CỘT 2: SỨ MỆNH (Trung bình - Hành động) */}
           {/* md:mt-12 để nằm ở giữa */}
-          <div className="md:mt-24 bg-[#F9F8F6] p-8 rounded-[2rem] border border-[#1C4ED8] shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 relative group">
+          <div className="md:mt-24 bg-[#F9F8F6] p-8 rounded-[2rem] border border-[#851A4B] shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 relative group">
             <div className="absolute top-0 right-0 p-8 opacity-10 group-hover:opacity-20 transition-opacity">
-              <Flag style={{ fontSize: 100 }} className="text-[#1C4ED8]" />
+              <Flag style={{ fontSize: 100 }} className="text-[#851A4B]" />
             </div>
 
-            <div className="w-14 h-14 bg-white text-[#1C4ED8] rounded-2xl flex items-center justify-center mb-6 shadow-sm">
+            <div className="w-14 h-14 bg-white text-[#851A4B] rounded-2xl flex items-center justify-center mb-6 shadow-sm">
               <Flag fontSize="large" />
             </div>
 
@@ -88,9 +88,9 @@ export default function Vision() {
               2. Sứ Mệnh
             </h3>
             <p className="text-slate-600 leading-relaxed mb-4 text-justify">
-              &quot;Kiến tạo những hành trình hạnh phúc, kết nối du khách với vẻ đẹp
-              bản địa Mũi Né thông qua dịch vụ vận chuyển an toàn, tiện lợi và
-              minh bạch.&quot;
+              &quot;Kiến tạo những hành trình hạnh phúc, kết nối du khách với vẻ
+              đẹp bản địa Mũi Né thông qua dịch vụ vận chuyển an toàn, tiện lợi
+              và minh bạch.&quot;
             </p>
             <p className="text-slate-600 leading-relaxed text-sm italic opacity-80">
               Chúng tôi không chỉ lái xe, chúng tôi là người bạn đồng hành tin
@@ -100,15 +100,15 @@ export default function Vision() {
 
           {/* CỘT 3: TẦM NHÌN (Cao nhất - Mục tiêu) */}
           {/* md:mt-0 để nằm cao nhất */}
-          <div className="md:mt-0 bg-[#F9F8F6] p-8 rounded-[2rem] border border-[#1C4ED8] shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 relative group">
+          <div className="md:mt-0 bg-[#F9F8F6] p-8 rounded-[2rem] border border-[#851A4B] shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 relative group">
             <div className="absolute top-0 right-0 p-8 opacity-10 group-hover:opacity-20 transition-opacity">
               <Visibility
                 style={{ fontSize: 100 }}
-                className="text-[#1C4ED8]"
+                className="text-[#851A4B]"
               />
             </div>
 
-            <div className="w-14 h-14 bg-white text-[#1C4ED8] rounded-2xl flex items-center justify-center mb-6 shadow-sm">
+            <div className="w-14 h-14 bg-white text-[#851A4B] rounded-2xl flex items-center justify-center mb-6 shadow-sm">
               <Visibility fontSize="large" />
             </div>
 
@@ -119,7 +119,7 @@ export default function Vision() {
               &quot;Trở thành thương hiệu du lịch & vận tải cá nhân hóa&quot;
               <strong>Top 1 tại Bình Thuận</strong> vào năm 2030.&quot;
             </p>
-            <div className="mt-6 pt-6 border-t border-[#1C4ED8]">
+            <div className="mt-6 pt-6 border-t border-[#851A4B]">
               <p className="font-bold text-slate-800 mb-2 text-sm uppercase tracking-wide">
                 Mục tiêu ngắn hạn:
               </p>

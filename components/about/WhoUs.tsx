@@ -11,7 +11,7 @@ export default function WhoUs() {
     <section className="py-24 px-4 md:px-8 max-w-[1440px] mx-auto bg-white overflow-hidden">
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
         <div className="relative">
-          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-sky-50 rounded-full blur-3xl -z-10"></div>
+          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-pink-50 rounded-full blur-3xl -z-10"></div>
 
           <div className="grid grid-cols-2 gap-4">
             <div className="relative pt-8">
@@ -22,30 +22,30 @@ export default function WhoUs() {
               />
             </div>
 
-              <img
-                src="/cars/xe-18-ghe.jpg"
-                alt="Minh Hy Team"
-                className="rounded-2xl shadow-xl w-full h-64 md:h-80 object-cover hover:-translate-y-2 transition-transform duration-500"
-              />
+            <img
+              src="/cars/xe-18-ghe.jpg"
+              alt="Bin Bon Team"
+              className="rounded-2xl shadow-xl w-full h-64 md:h-80 object-cover hover:-translate-y-2 transition-transform duration-500"
+            />
           </div>
         </div>
 
         <div>
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-100 text-[#0EA5E9] mb-6">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-pink-100 text-[#D83875] mb-6">
             <WhereToVote fontSize="small" />
             <span className="text-xs font-bold uppercase tracking-wider">
-              Về Minh Hy Travels
+              Về Bin Bon Travels
             </span>
           </div>
 
           <h2 className="text-3xl md:text-5xl font-bold text-slate-900 mb-6 leading-tight">
             Chúng tôi là <br />
-            <span className="text-[#0EA5E9]">Người Địa Phương</span>, <br />
+            <span className="text-[#D83875]">Người Địa Phương</span>, <br />
             làm du lịch tận tâm.
           </h2>
 
           <p className="text-slate-600 text-lg leading-relaxed mb-8 text-justify">
-            Minh Hy Travels không phải là một sàn trung gian công nghệ. Chúng
+            Bin Bon Travels không phải là một sàn trung gian công nghệ. Chúng
             tôi là đội ngũ những người con sinh ra tại Phan Thiết, sở hữu đội xe
             riêng và khao khát giới thiệu vẻ đẹp quê hương đến du khách.
           </p>
@@ -67,7 +67,7 @@ export default function WhoUs() {
             </div>
 
             <div className="flex gap-4 group">
-              <div className="w-12 h-12 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center shrink-0 group-hover:bg-blue-600 group-hover:text-white transition-colors">
+              <div className="w-12 h-12 bg-pink-100 text-pink-600 rounded-xl flex items-center justify-center shrink-0 group-hover:bg-pink-600 group-hover:text-white transition-colors">
                 <LocalCarWash />
               </div>
               <div>

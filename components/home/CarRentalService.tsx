@@ -22,15 +22,15 @@ export default function CarRentalService() {
   };
 
   return (
-    <section className="bg-[#EBF6FA] py-8 relative">
+    <section className="bg-[#FCE6EA] py-8 relative">
       <div className="max-w-[1440px] mx-auto px-4">
         {/* Header & Navigation */}
         <div className="flex justify-between items-end mb-10">
           <div>
-            <span className="text-[#1CA8CB] font-bold tracking-wider uppercase text-xs mb-2 block">
+            <span className="text-[#D83875] font-bold tracking-wider uppercase text-xs mb-2 block">
               Đội Xe Của Chúng Tôi
             </span>
-            <h2 className="text-3xl md:text-4xl font-black text-[#111418] uppercase tracking-tight">
+            <h2 className="text-3xl md:text-4xl font-black text-[#2E1422] uppercase tracking-tight">
               Các Dòng Xe Phục Vụ
             </h2>
           </div>
@@ -39,13 +39,13 @@ export default function CarRentalService() {
           <div className="hidden lg:flex gap-3">
             <button
               onClick={() => scrollCarousel("left")}
-              className="size-10 rounded-full border border-gray-200 flex items-center justify-center hover:border-blue-600 hover:text-blue-600 hover:bg-blue-50 transition-all active:scale-95"
+              className="size-10 rounded-full border border-gray-200 flex items-center justify-center hover:border-pink-600 hover:text-pink-600 hover:bg-pink-50 transition-all active:scale-95"
             >
               <ArrowBack fontSize="small" />
             </button>
             <button
               onClick={() => scrollCarousel("right")}
-              className="size-10 rounded-full bg-[#1CA8CB] text-white flex items-center justify-center shadow-lg shadow-[#1CA8CB]/30 hover:bg-[#1CA8CB]/70 transition-all active:scale-95"
+              className="size-10 rounded-full bg-[#D83875] text-white flex items-center justify-center shadow-lg shadow-[#D83875]/30 hover:bg-[#D83875]/70 transition-all active:scale-95"
             >
               <ArrowForward fontSize="small" />
             </button>
@@ -69,7 +69,7 @@ export default function CarRentalService() {
               >
                 <div className="bg-white rounded-2xl p-5 border border-gray-100 shadow-[0_4px_20px_rgb(0,0,0,0.03)] hover:shadow-[0_10px_30px_rgb(0,0,0,0.08)] hover:-translate-y-1 transition-all duration-300 h-full flex flex-col relative overflow-hidden">
                   {/* Header Style Name (Italic Gray) */}
-                  <h3 className="text-black font-black italic text-lg uppercase tracking-wide mb-4 group-hover/card:text-[#2863EB] transition-colors z-10 line-clamp-1">
+                  <h3 className="text-black font-black italic text-lg uppercase tracking-wide mb-4 group-hover/card:text-[#A7245B] transition-colors z-10 line-clamp-1">
                     {car.name}
                   </h3>
 
@@ -93,7 +93,7 @@ export default function CarRentalService() {
 
                   {/* Details Row 1: Name */}
                   <div className="mb-2 z-10">
-                    <h4 className="text-[#1CA8CB] font-bold text-sm uppercase">
+                    <h4 className="text-[#D83875] font-bold text-sm uppercase">
                       {car.name}
                     </h4>
                   </div>

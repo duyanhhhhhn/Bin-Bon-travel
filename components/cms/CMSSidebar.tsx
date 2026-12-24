@@ -33,22 +33,14 @@ export default function CMSSidebar({ collapsed = false, mobileMenuOpen = false, 
     <>
       {/* Mobile Sidebar Drawer */}
       <aside
-        className={`fixed left-0 top-0 z-50 h-full w-64 flex-col border-r border-slate-200 bg-white dark:border-slate-800 dark:bg-[#15222b] transition-transform duration-300 md:hidden ${
+        className={`fixed left-0 top-0 z-50 h-full w-64 flex-col border-r border-slate-200 bg-white dark:border-slate-800 dark:bg-[#26101B] transition-transform duration-300 md:hidden ${
           mobileMenuOpen ? 'translate-x-0' : '-translate-x-full'
         }`}
       >
         {/* Header Sidebar Mobile */}
-        <div className="flex h-16 items-center px-6 border-b border-slate-100 dark:border-slate-800 justify-between">
+        <div className="flex h-16 items-center px-4 border-b border-slate-100 dark:border-slate-800 justify-between">
           <div className="flex items-center">
-            <img src="/logo/logo_minh_hy.png" alt="TravelCMS" className="text-primary w-10 h-10" />
-            <div className="flex flex-col ml-2">
-              <h1 className="text-lg font-bold leading-none tracking-tight">
-                Minh Hy Travels
-              </h1>
-              <span className="text-xs text-slate-500 dark:text-slate-400 font-medium">
-                Trang Quản Trị
-              </span>
-            </div>
+            <img src="/logo/logo_bin_bon.png" alt="Bin Bon Travel & Laundry" className="h-11 w-auto object-contain" />
           </div>
           <button
             onClick={onCloseMobile}
@@ -110,27 +102,21 @@ export default function CMSSidebar({ collapsed = false, mobileMenuOpen = false, 
 
       {/* Desktop Sidebar */}
       <aside
-        className={`hidden md:flex flex-col border-r border-slate-200 bg-white dark:border-slate-800 dark:bg-[#15222b] transition-all duration-300 ${
+        className={`hidden md:flex flex-col border-r border-slate-200 bg-white dark:border-slate-800 dark:bg-[#26101B] transition-all duration-300 ${
           collapsed ? "w-20" : "w-64"
         }`}
       >
       {/* Header Sidebar */}
       <div
         className={`flex h-16 items-center border-b border-slate-100 dark:border-slate-800 transition-all duration-300 ${
-          collapsed ? "px-3 justify-center" : "px-6"
+          collapsed ? "px-2 justify-center" : "px-4"
         }`}
       >
-        <img src="/logo/logo_minh_hy.png" alt="TravelCMS" className="text-primary w-10 h-10" />
-        {!collapsed && (
-          <div className="flex flex-col ml-2">
-            <h1 className="text-lg font-bold leading-none tracking-tight">
-              Minh Hy Travels
-            </h1>
-            <span className="text-xs text-slate-500 dark:text-slate-400 font-medium">
-              Trang Quản Trị
-            </span>
-          </div>
-        )}
+        <img
+          src="/logo/logo_bin_bon.png"
+          alt="Bin Bon Travel & Laundry"
+          className={collapsed ? "w-14 h-auto object-contain" : "h-12 w-auto object-contain"}
+        />
       </div>
 
       {/* Menu Items */}

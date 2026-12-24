@@ -33,7 +33,7 @@ export default function CMSNavbar({ onToggleSidebar }: CMSNavbarProps) {
   }, []);
 
   return (
-    <header className="flex h-16 w-full items-center justify-between border-b border-slate-200 bg-white px-6 dark:border-slate-800 dark:bg-[#15222b] relative z-40">
+    <header className="flex h-16 w-full items-center justify-between border-b border-slate-200 bg-white px-6 dark:border-slate-800 dark:bg-[#26101B] relative z-40">
       {/* --- LEFT SIDE: Menu Toggle & Search --- */}
       <div className="flex items-center gap-4">
         <button
@@ -101,7 +101,7 @@ export default function CMSNavbar({ onToggleSidebar }: CMSNavbarProps) {
               {/* Header của Menu */}
               <div className="px-4 py-3 border-b border-slate-100 dark:border-slate-700">
                 <p className="text-sm font-bold text-slate-900 dark:text-white">
-                  Minh Hy Travels
+                  Bin Bon Travels
                 </p>
                 <p className="text-xs text-slate-500 dark:text-slate-400 truncate">
                   admin@minhhytravels.com

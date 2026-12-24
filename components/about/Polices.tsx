@@ -14,7 +14,7 @@ export default function Polices() {
               "Hỗ trợ đổi xe nhanh chóng",
             ].map((item, idx) => (
               <div key={idx} className="flex items-center gap-2">
-                <CheckCircle className="text-[#0EA5E9]" fontSize="small" />
+                <CheckCircle className="text-[#D83875]" fontSize="small" />
                 <span className="text-slate-700 font-medium">{item}</span>
               </div>
             ))}
@@ -23,11 +23,12 @@ export default function Polices() {
         <div className="h-full w-[1px] bg-slate-200 hidden md:block"></div>
         <div className="flex-1 text-center md:text-left">
           <p className="text-slate-500 mb-2 italic">
-            &quot;Chúng tôi hiểu rằng mỗi chuyến đi là một trải nghiệm quý giá. Minh
-            Hy Travels cam kết nỗ lực 200% để bạn có những kỷ niệm đẹp nhất.&quot;
+            &quot;Chúng tôi hiểu rằng mỗi chuyến đi là một trải nghiệm quý giá.
+            Minh Hy Travels cam kết nỗ lực 200% để bạn có những kỷ niệm đẹp
+            nhất.&quot;
           </p>
           <p className="font-bold text-slate-900 mt-4">
-            - Founder, Minh Hy Travels
+            - Founder, Bin Bon Travels
           </p>
         </div>
       </div>

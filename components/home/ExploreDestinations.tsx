@@ -49,7 +49,7 @@ export default function ExploreDestinations() {
         <h2 className="text-4xl md:text-5xl font-bold text-text-main max-w-lg leading-tight">
           Khám phá hành trình
           <br />
-          <span className="Text-3xl text-[#1CA8CB]  italic">
+          <span className="Text-3xl text-[#D83875]  italic">
             Tổng hợp các tour nổi bật
           </span>
         </h2>
@@ -57,7 +57,7 @@ export default function ExploreDestinations() {
           <p className="text-text-muted text-sm leading-relaxed">
             Hơn 50+ tour du lịch độc đáo từ Mũi Né, Phan Thiết đến các vùng lân
             cận. Khám phá vẻ đẹp văn hóa, thiên nhiên và ẩm thực cùng{" "}
-            <span className="font-bold text-text-main">Minh Hy Travels</span>.
+            <span className="font-bold text-text-main">Bin Bon Travels</span>.
             Đặt tour ngay hôm nay!
           </p>
         </div>
@@ -66,7 +66,7 @@ export default function ExploreDestinations() {
       {/* Filter - Đổi thành các loại hình Tour */}
       <div className="flex flex-wrap items-center justify-between gap-4 mb-10">
         <div className="flex flex-wrap gap-2">
-          <button className="px-6 py-2.5 bg-[#1CA8CB] text-white rounded-full text-sm font-bold shadow-lg hover:shadow-xl transition-all">
+          <button className="px-6 py-2.5 bg-[#D83875] text-white rounded-full text-sm font-bold shadow-lg hover:shadow-xl transition-all">
             Tour Nổi Bật
           </button>
         </div>
@@ -87,7 +87,7 @@ export default function ExploreDestinations() {
                 <Favorite className="text-white text-lg block" />
               </div>
               {/* Tag nhỏ trên ảnh */}
-              <div className="absolute top-4 left-4 bg-[#1CA8CB]/90 text-white text-xs font-bold px-3 py-1 rounded-full z-10">
+              <div className="absolute top-4 left-4 bg-[#D83875]/90 text-white text-xs font-bold px-3 py-1 rounded-full z-10">
                 {tour.tag}
               </div>
             </div>
@@ -129,7 +129,10 @@ export default function ExploreDestinations() {
 
       {/* View All */}
       <div className="flex justify-center">
-        <Link href="/tour-du-lich" className="px-8 py-3 bg-white border border-gray-200 rounded-full font-bold text-sm text-text-main hover:bg-gray-50 hover:shadow-lg transition-all">
+        <Link
+          href="/tour-du-lich"
+          className="px-8 py-3 bg-white border border-gray-200 rounded-full font-bold text-sm text-text-main hover:bg-gray-50 hover:shadow-lg transition-all"
+        >
           Xem tất cả Tour
         </Link>
       </div>

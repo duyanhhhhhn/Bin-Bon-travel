@@ -13,7 +13,7 @@ import {  Link } from "@mui/material";
 
 export default function MotorbikeRental() {
   return (
-    <section className="bg-[#EBF6FA] py-8 relative overflow-hidden">
+    <section className="bg-[#FCE6EA] py-8 relative overflow-hidden">
       {/* Background Decor (Blob hình học) */}
       <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-teal-50 rounded-full blur-3xl -ml-20 -mb-20 opacity-60 pointer-events-none"></div>
 
@@ -21,7 +21,7 @@ export default function MotorbikeRental() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           {/* --- CỘT TRÁI: NỘI DUNG (Content) --- */}
           <div className="relative z-10 order-2 lg:order-1">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1CA8CB] text-white mb-6">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#D83875] text-white mb-6">
               <TwoWheeler fontSize="small" />
               <span className="text-xs font-bold uppercase tracking-wider">
                 Xe Máy
@@ -31,26 +31,26 @@ export default function MotorbikeRental() {
             <h2 className="text-4xl md:text-5xl font-black text-slate-900 mb-4 leading-tight">
               THUÊ XE MÁY TỰ LÁI
             </h2>
-            <h3 className="text-xl md:text-2xl font-medium text-[#1CA8CB] mb-8">
+            <h3 className="text-xl md:text-2xl font-medium text-[#D83875] mb-8">
               Linh hoạt – Tiết kiệm – Chủ động lịch trình
             </h3>
 
             {/* Quote nổi bật */}
             <div className="relative mb-10">
-              <span className="absolute -top-4 -left-2 text-6xl text-[#1CA8CB] opacity-50 font-serif">
+              <span className="absolute -top-4 -left-2 text-6xl text-[#D83875] opacity-50 font-serif">
                 “
               </span>
-              <p className="text-xl md:text-2xl font-serif italic text-slate-800 font-bold leading-relaxed pl-6 border-l-4 border-[#1CA8CB]">
+              <p className="text-xl md:text-2xl font-serif italic text-slate-800 font-bold leading-relaxed pl-6 border-l-4 border-[#D83875]">
                 &quot;Xe máy là dịch vụ <br />
-                <span className="[#1CA8CB]">tự do cá nhân.</span>&quot;
+                <span className="[#D83875]">tự do cá nhân.</span>&quot;
               </p>
             </div>
 
             {/* Danh sách tính năng (Feature Cards) */}
             <div className="space-y-4 mb-10">
               {/* Card 1 */}
-              <div className="flex items-center gap-4 p-4 bg-white rounded-2xl shadow-sm border border-slate-100 hover:shadow-md hover:border-[#1CA8CB] transition-all group">
-                <div className="bg-[#1CA8CB]/10 text-[#1CA8CB] p-3 rounded-xl group-hover:bg-[#1CA8CB]/50 group-hover:text-white transition-colors">
+              <div className="flex items-center gap-4 p-4 bg-white rounded-2xl shadow-sm border border-slate-100 hover:shadow-md hover:border-[#D83875] transition-all group">
+                <div className="bg-[#D83875]/10 text-[#D83875] p-3 rounded-xl group-hover:bg-[#D83875]/50 group-hover:text-white transition-colors">
                   <TwoWheeler />
                 </div>
                 <div>
@@ -65,7 +65,7 @@ export default function MotorbikeRental() {
 
               {/* Card 2 */}
               <div className="flex items-center gap-4 p-4 bg-white rounded-2xl shadow-sm border border-slate-100 hover:shadow-md hover:border-teal-200 transition-all group">
-                <div className="bg-[#1CA8CB]/10  text-[#1CA8CB] p-3 rounded-xl group-hover:bg-[#1CA8CB]/50 group-hover:text-white transition-colors">
+                <div className="bg-[#D83875]/10  text-[#D83875] p-3 rounded-xl group-hover:bg-[#D83875]/50 group-hover:text-white transition-colors">
                   <MonetizationOn />
                 </div>
                 <div>
@@ -80,7 +80,7 @@ export default function MotorbikeRental() {
 
               {/* Card 3 */}
               <div className="flex items-center gap-4 p-4 bg-white rounded-2xl shadow-sm border border-slate-100 hover:shadow-md hover:border-teal-200 transition-all group">
-                <div className="bg-[#1CA8CB]/10 text-[#1CA8CB] p-3 rounded-xl group-hover:bg-[#1CA8CB]/50 group-hover:text-white transition-colors">
+                <div className="bg-[#D83875]/10 text-[#D83875] p-3 rounded-xl group-hover:bg-[#D83875]/50 group-hover:text-white transition-colors">
                   <DeliveryDining />
                 </div>
                 <div>
@@ -96,7 +96,7 @@ export default function MotorbikeRental() {
             <div className="flex">
               <Link
                 href="tel:0393934534"
-                className="bg-[#1CA8CB] no-underline hover:bg-[#1CA8CB]/80 text-white rounded-full px-8 py-4 text-base font-bold shadow-lg flex gap-4 shadow-[#1CA8CB]/30 transition-all"
+                className="bg-[#D83875] no-underline hover:bg-[#D83875]/80 text-white rounded-full px-8 py-4 text-base font-bold shadow-lg flex gap-4 shadow-[#D83875]/30 transition-all"
               >
                 <Call /> Liên hệ ngay
               </Link>
@@ -115,7 +115,7 @@ export default function MotorbikeRental() {
 
               {/* Badge An Toàn */}
               <div className="absolute bottom-6 right-6 bg-white/95 backdrop-blur px-5 py-3 rounded-2xl shadow-lg flex items-center gap-3 animate-bounce-slow">
-                <div className="bg-[#1CA8CB]/10 p-2 rounded-full text-[#1CA8CB]">
+                <div className="bg-[#D83875]/10 p-2 rounded-full text-[#D83875]">
                   <VerifiedUser fontSize="small" />
                 </div>
                 <div>

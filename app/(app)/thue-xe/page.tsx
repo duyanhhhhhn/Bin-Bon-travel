@@ -12,8 +12,6 @@ import {
 } from "@mui/icons-material";
 import CarRentalService from "@/components/home/CarRentalService";
 
-
-
 const popularRoutes = [
   {
     route: "Sài Gòn ⇄ Mũi Né",
@@ -46,9 +44,8 @@ const popularRoutes = [
 ];
 
 export default function CarRentalPage() {
-
   return (
-    <div className="bg-[#f6f7f8] min-h-screen font-sans text-slate-800">
+    <div className="bg-[#FDF8FA] min-h-screen font-sans text-slate-800">
       {/* 1. HERO SECTION */}
       <div className="relative h-[400px] flex items-center justify-center bg-slate-900 overflow-hidden">
         <div className="absolute inset-0">
@@ -59,7 +56,7 @@ export default function CarRentalPage() {
           />
         </div>
         <div className="relative z-10 text-center px-4 max-w-4xl">
-          <span className="inline-block py-1 px-3 rounded-full bg-[#0EA5E9]/20 border border-[#0EA5E9]/50 text-[#0EA5E9] backdrop-blur-sm text-sm font-bold uppercase mb-4">
+          <span className="inline-block py-1 px-3 rounded-full bg-[#D83875]/20 border border-[#D83875]/50 text-[#D83875] backdrop-blur-sm text-sm font-bold uppercase mb-4">
             Dịch vụ vận tải uy tín
           </span>
           <h1 className="text-4xl md:text-5xl font-extrabold text-white mb-6">
@@ -70,9 +67,9 @@ export default function CarRentalPage() {
             <br className="hidden md:block" />
             Tài xế bản địa, lái xe an toàn, phục vụ tận tâm.
           </p>
-          <button className=" bg-[#0EA5E9] hover:bg-sky-600 text-white font-bold py-3 px-8 rounded-full shadow-lg shadow-sky-500/30 transition-transform transform hover:-translate-y-1 flex items-center gap-2 mx-auto">
+          <button className=" bg-[#D83875] hover:bg-pink-600 text-white font-bold py-3 px-8 rounded-full shadow-lg shadow-pink-500/30 transition-transform transform hover:-translate-y-1 flex items-center gap-2 mx-auto">
             <a href="tel:0393934534">
-              <Call /> Đặt Xe: 0393 934 534
+              <Call /> Đặt Xe: 0945474264
             </a>
           </button>
         </div>
@@ -102,7 +99,7 @@ export default function CarRentalPage() {
               key={idx}
               className="bg-white p-8 rounded-2xl shadow-xl shadow-slate-200/50 border border-slate-50 flex flex-col items-center text-center hover:-translate-y-1 transition-all"
             >
-              <div className="text-[#0EA5E9] mb-4">{item.icon}</div>
+              <div className="text-[#D83875] mb-4">{item.icon}</div>
               <h3 className="text-xl font-bold text-slate-900 mb-2">
                 {item.title}
               </h3>
@@ -112,7 +109,7 @@ export default function CarRentalPage() {
         </div>
       </section>
 
-      <CarRentalService/>
+      <CarRentalService />
 
       {/* 4. PRICING TABLE (Bảng giá tuyến đường) */}
       <section className="py-16 bg-white border-t border-slate-100">
@@ -139,7 +136,7 @@ export default function CarRentalPage() {
               </thead>
               <tbody className="divide-y divide-slate-100">
                 {popularRoutes.map((route, idx) => (
-                  <tr key={idx} className="hover:bg-sky-50 transition-colors">
+                  <tr key={idx} className="hover:bg-pink-50 transition-colors">
                     <td className="px-6 py-4">
                       <p className="font-bold text-slate-900 text-base">
                         {route.route}
@@ -159,7 +156,10 @@ export default function CarRentalPage() {
                       {route.price16}
                     </td>
                     <td className="px-6 py-4 text-right">
-                      <a href="/dat-xe"  className="text-[#0EA5E9] font-bold text-xs hover:underline  uppercase">
+                      <a
+                        href="/dat-xe"
+                        className="text-[#D83875] font-bold text-xs hover:underline  uppercase"
+                      >
                         Đặt xe
                       </a>
                     </td>
@@ -177,7 +177,7 @@ export default function CarRentalPage() {
 
       {/* 5. SERVICES INFO (Tiện ích đi kèm) */}
       <section className="py-16 px-4 md:px-8 max-w-[1440px] mx-auto">
-        <div className="bg-[#0EA5E9] rounded-3xl p-8 md:p-12 text-white flex flex-col md:flex-row items-center justify-between gap-8 relative overflow-hidden">
+        <div className="bg-[#D83875] rounded-3xl p-8 md:p-12 text-white flex flex-col md:flex-row items-center justify-between gap-8 relative overflow-hidden">
           {/* Decor */}
           <div className="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full blur-3xl -mr-16 -mt-16"></div>
 
@@ -203,14 +203,14 @@ export default function CarRentalPage() {
           </div>
 
           <div className="relative z-10 text-center md:text-right">
-            <p className="text-blue-100 mb-6 text-sm md:text-base">
+            <p className="text-pink-100 mb-6 text-sm md:text-base">
               Bạn cần xe đi ngay? Chúng tôi có mặt sau 30 phút.
             </p>
             <a
               href="tel:0393934534"
-              className="bg-white text-[#0EA5E9] hover:bg-slate-100 font-bold py-3 px-8 rounded-full shadow-lg transition-colors"
+              className="bg-white text-[#D83875] hover:bg-slate-100 font-bold py-3 px-8 rounded-full shadow-lg transition-colors"
             >
-              Gọi Ngay: 0393 934 534
+              Gọi Ngay: 0945474264
             </a>
           </div>
         </div>

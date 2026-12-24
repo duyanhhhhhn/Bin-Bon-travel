@@ -16,7 +16,7 @@ import {
 
 export default function BookingPage() {
   return (
-    <div className="relative min-h-screen flex flex-col bg-[#f6f7f8]">
+    <div className="relative min-h-screen flex flex-col bg-[#FDF8FA]">
       {/* --- HERO BACKGROUND --- */}
       <div className="absolute inset-x-0 top-0 h-[500px] w-full z-0 overflow-hidden">
         <div
@@ -26,7 +26,7 @@ export default function BookingPage() {
           }}
         ></div>
         {/* Gradient Overlay */}
-        <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/10 to-[#f6f7f8]"></div>
+        <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/10 to-[#FDF8FA]"></div>
       </div>
 
       {/* --- CONTENT CONTAINER --- */}
@@ -47,7 +47,7 @@ export default function BookingPage() {
             {/* SECTION 1: CUSTOMER INFO */}
             <div className="p-6 md:p-8 lg:p-10">
               <div className="flex items-center gap-3 mb-6">
-                <Person className="text-[#0062ff] text-2xl" />
+                <Person className="text-[#A7245B] text-2xl" />
                 <h2 className="text-gray-900 text-xl font-bold">
                   Thông tin khách hàng
                 </h2>
@@ -62,7 +62,7 @@ export default function BookingPage() {
                     type="text"
                     placeholder="Nhập họ tên của bạn"
                     // Đã thêm class 'border' và 'bg-gray-50'
-                    className="w-full h-12 rounded-lg border border-gray-300 bg-gray-50 text-gray-900 focus:border-[#0062ff] focus:ring-[#0062ff] focus:ring-1 outline-none px-4 transition-all"
+                    className="w-full h-12 rounded-lg border border-gray-300 bg-gray-50 text-gray-900 focus:border-[#A7245B] focus:ring-[#A7245B] focus:ring-1 outline-none px-4 transition-all"
                   />
                 </label>
 
@@ -78,7 +78,7 @@ export default function BookingPage() {
                       type="tel"
                       placeholder="09xxxxxxxxx"
                       // Đã thêm class 'border' và 'bg-gray-50'
-                      className="w-full h-12 pl-10 rounded-lg border border-gray-300 bg-gray-50 text-gray-900 focus:border-[#0062ff] focus:ring-[#0062ff] focus:ring-1 outline-none px-4 transition-all"
+                      className="w-full h-12 pl-10 rounded-lg border border-gray-300 bg-gray-50 text-gray-900 focus:border-[#A7245B] focus:ring-[#A7245B] focus:ring-1 outline-none px-4 transition-all"
                     />
                   </div>
                 </label>
@@ -95,7 +95,7 @@ export default function BookingPage() {
                       type="email"
                       placeholder="example@gmail.com"
                       // Đã thêm class 'border' và 'bg-gray-50'
-                      className="w-full h-12 pl-10 rounded-lg border border-gray-300 bg-gray-50 text-gray-900 focus:border-[#0062ff] focus:ring-[#0062ff] focus:ring-1 outline-none px-4 transition-all"
+                      className="w-full h-12 pl-10 rounded-lg border border-gray-300 bg-gray-50 text-gray-900 focus:border-[#A7245B] focus:ring-[#A7245B] focus:ring-1 outline-none px-4 transition-all"
                     />
                   </div>
                 </label>
@@ -105,7 +105,7 @@ export default function BookingPage() {
             {/* SECTION 2: BOOKING INFO */}
             <div className="p-6 md:p-8 lg:p-10 bg-white">
               <div className="flex items-center gap-3 mb-6">
-                <DirectionsCar className="text-[#0062ff] text-2xl" />
+                <DirectionsCar className="text-[#A7245B] text-2xl" />
                 <h2 className="text-gray-900 text-xl font-bold">
                   Thông tin đặt xe
                 </h2>
@@ -113,16 +113,16 @@ export default function BookingPage() {
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6">
                 {/* Route Selection Box */}
-                <div className="md:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-6 p-4 bg-blue-50/50 rounded-xl border border-blue-100">
+                <div className="md:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-6 p-4 bg-pink-50/50 rounded-xl border border-pink-100">
                   <label className="block">
                     <span className="text-gray-700 font-medium text-sm mb-1.5 block">
                       Chọn Khởi hành <span className="text-red-500">*</span>
                     </span>
                     <div className="relative">
-                      <div className="absolute left-3 top-3 text-[#0062ff]">
+                      <div className="absolute left-3 top-3 text-[#A7245B]">
                         <TripOrigin fontSize="small" />
                       </div>
-                      <select className="w-full h-12 pl-10 rounded-lg border border-gray-300 bg-white text-gray-900 focus:border-[#0062ff] focus:ring-[#0062ff] focus:ring-1 outline-none px-4 cursor-pointer">
+                      <select className="w-full h-12 pl-10 rounded-lg border border-gray-300 bg-white text-gray-900 focus:border-[#A7245B] focus:ring-[#A7245B] focus:ring-1 outline-none px-4 cursor-pointer">
                         <option value="" disabled selected>
                           Chọn điểm đi
                         </option>
@@ -142,7 +142,7 @@ export default function BookingPage() {
                       <div className="absolute left-3 top-3 text-red-500">
                         <LocationOn fontSize="small" />
                       </div>
-                      <select className="w-full h-12 pl-10 rounded-lg border border-gray-300 bg-white text-gray-900 focus:border-[#0062ff] focus:ring-[#0062ff] focus:ring-1 outline-none px-4 cursor-pointer">
+                      <select className="w-full h-12 pl-10 rounded-lg border border-gray-300 bg-white text-gray-900 focus:border-[#A7245B] focus:ring-[#A7245B] focus:ring-1 outline-none px-4 cursor-pointer">
                         <option value="" disabled selected>
                           Chọn điểm đến
                         </option>
@@ -160,7 +160,7 @@ export default function BookingPage() {
                   <span className="text-gray-700 font-medium text-sm mb-1.5 block">
                     Chọn loại xe <span className="text-red-500">*</span>
                   </span>
-                  <select className="w-full h-12 rounded-lg border border-gray-300 bg-white text-gray-900 focus:border-[#0062ff] focus:ring-[#0062ff] focus:ring-1 outline-none px-4 cursor-pointer">
+                  <select className="w-full h-12 rounded-lg border border-gray-300 bg-white text-gray-900 focus:border-[#A7245B] focus:ring-[#A7245B] focus:ring-1 outline-none px-4 cursor-pointer">
                     <option value="" disabled selected>
                       Vui lòng chọn xe
                     </option>
@@ -184,7 +184,7 @@ export default function BookingPage() {
                       type="number"
                       min="1"
                       placeholder="VD: 4"
-                      className="w-full h-12 pl-10 rounded-lg border border-gray-300 bg-white text-gray-900 focus:border-[#0062ff] focus:ring-[#0062ff] focus:ring-1 outline-none px-4"
+                      className="w-full h-12 pl-10 rounded-lg border border-gray-300 bg-white text-gray-900 focus:border-[#A7245B] focus:ring-[#A7245B] focus:ring-1 outline-none px-4"
                     />
                   </div>
                 </label>
@@ -200,7 +200,7 @@ export default function BookingPage() {
                     </div>
                     <input
                       type="date"
-                      className="w-full h-12 pl-10 rounded-lg border border-gray-300 bg-white text-gray-900 focus:border-[#0062ff] focus:ring-[#0062ff] focus:ring-1 outline-none px-4 cursor-pointer"
+                      className="w-full h-12 pl-10 rounded-lg border border-gray-300 bg-white text-gray-900 focus:border-[#A7245B] focus:ring-[#A7245B] focus:ring-1 outline-none px-4 cursor-pointer"
                     />
                   </div>
                 </label>
@@ -215,7 +215,7 @@ export default function BookingPage() {
                     </div>
                     <input
                       type="time"
-                      className="w-full h-12 pl-10 rounded-lg border border-gray-300 bg-white text-gray-900 focus:border-[#0062ff] focus:ring-[#0062ff] focus:ring-1 outline-none px-4 cursor-pointer"
+                      className="w-full h-12 pl-10 rounded-lg border border-gray-300 bg-white text-gray-900 focus:border-[#A7245B] focus:ring-[#A7245B] focus:ring-1 outline-none px-4 cursor-pointer"
                     />
                   </div>
                 </label>
@@ -228,7 +228,7 @@ export default function BookingPage() {
                   <input
                     type="text"
                     placeholder="Số nhà, đường, khách sạn..."
-                    className="w-full h-12 rounded-lg border border-gray-300 bg-white text-gray-900 focus:border-[#0062ff] focus:ring-[#0062ff] focus:ring-1 outline-none px-4"
+                    className="w-full h-12 rounded-lg border border-gray-300 bg-white text-gray-900 focus:border-[#A7245B] focus:ring-[#A7245B] focus:ring-1 outline-none px-4"
                   />
                 </label>
 
@@ -239,7 +239,7 @@ export default function BookingPage() {
                   <input
                     type="text"
                     placeholder="Số nhà, đường, khu nghỉ dưỡng..."
-                    className="w-full h-12 rounded-lg border border-gray-300 bg-white text-gray-900 focus:border-[#0062ff] focus:ring-[#0062ff] focus:ring-1 outline-none px-4"
+                    className="w-full h-12 rounded-lg border border-gray-300 bg-white text-gray-900 focus:border-[#A7245B] focus:ring-[#A7245B] focus:ring-1 outline-none px-4"
                   />
                 </label>
 
@@ -248,7 +248,7 @@ export default function BookingPage() {
                   <label className="inline-flex items-center gap-3 cursor-pointer group select-none">
                     <input
                       type="checkbox"
-                      className="w-5 h-5 rounded text-[#0062ff] border-gray-300 focus:ring-[#0062ff] cursor-pointer"
+                      className="w-5 h-5 rounded text-[#A7245B] border-gray-300 focus:ring-[#A7245B] cursor-pointer"
                     />
                     <span className="text-gray-900 font-medium">
                       Chọn Khứ hồi (Hai chiều)
@@ -264,7 +264,7 @@ export default function BookingPage() {
                   <textarea
                     placeholder="Nhập ghi chú của bạn tại đây..."
                     // Đã thêm class border, bg-white và focus style
-                    className="w-full min-h-[100px] rounded-lg border border-gray-300 bg-white text-gray-900 focus:border-[#0062ff] focus:ring-[#0062ff] focus:ring-1 outline-none p-4 resize-y"
+                    className="w-full min-h-[100px] rounded-lg border border-gray-300 bg-white text-gray-900 focus:border-[#A7245B] focus:ring-[#A7245B] focus:ring-1 outline-none p-4 resize-y"
                   ></textarea>
                 </div>
               </div>
@@ -274,7 +274,7 @@ export default function BookingPage() {
             <div className="p-6 md:p-8 bg-gray-50 flex flex-col sm:flex-row justify-end gap-4">
               <button
                 type="button"
-                className="w-full sm:w-auto min-w-[200px] h-12 bg-[#1CA8CB] hover:bg-[#1CA8CB]/80 text-white font-bold rounded-lg shadow-lg shadow-blue-500/30 flex items-center justify-center gap-2 transition-all transform hover:scale-[1.02]"
+                className="w-full sm:w-auto min-w-[200px] h-12 bg-[#D83875] hover:bg-[#D83875]/80 text-white font-bold rounded-lg shadow-lg shadow-pink-500/30 flex items-center justify-center gap-2 transition-all transform hover:scale-[1.02]"
               >
                 <span>Đặt xe ngay</span>
                 <ArrowForward fontSize="small" />

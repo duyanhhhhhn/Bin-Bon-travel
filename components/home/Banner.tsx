@@ -71,7 +71,7 @@ export default function Banner() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[1.5fr_auto_1.5fr_1fr_1fr_auto] gap-4 items-center">
             {/* 1. Điểm đi (Origin) */}
             <div className="relative group">
-              <div className="flex items-center border border-gray-300 rounded-lg px-4 py-3 hover:border-blue-400 focus-within:border-blue-500 focus-within:ring-1 focus-within:ring-blue-500 bg-white transition-all h-[56px]">
+              <div className="flex items-center border border-gray-300 rounded-lg px-4 py-3 hover:border-pink-400 focus-within:border-pink-500 focus-within:ring-1 focus-within:ring-pink-500 bg-white transition-all h-[56px]">
                 <input
                   type="text"
                   placeholder="Điểm đi?"
@@ -83,14 +83,14 @@ export default function Banner() {
 
             {/* 2. Swap Button (Nút đảo chiều) */}
             <div className="flex justify-center -my-2 lg:my-0">
-              <button className="p-2 rounded-full hover:bg-gray-100 text-gray-400 hover:text-blue-500 transition-colors">
+              <button className="p-2 rounded-full hover:bg-gray-100 text-gray-400 hover:text-pink-500 transition-colors">
                 <SwapHoriz />
               </button>
             </div>
 
             {/* 3. Điểm đến (Destination) */}
             <div className="relative group">
-              <div className="flex items-center border border-gray-300 rounded-lg px-4 py-3 hover:border-blue-400 focus-within:border-blue-500 focus-within:ring-1 focus-within:ring-blue-500 bg-white transition-all h-[56px]">
+              <div className="flex items-center border border-gray-300 rounded-lg px-4 py-3 hover:border-pink-400 focus-within:border-pink-500 focus-within:ring-1 focus-within:ring-pink-500 bg-white transition-all h-[56px]">
                 <input
                   type="text"
                   placeholder="Điểm đến?"
@@ -102,7 +102,7 @@ export default function Banner() {
 
             {/* 4. Ngày đi (Date Picker) */}
             <div className="relative group">
-              <div className="flex items-center border border-gray-300 rounded-lg px-4 py-3 hover:border-blue-400 bg-white transition-all h-[56px]">
+              <div className="flex items-center border border-gray-300 rounded-lg px-4 py-3 hover:border-pink-400 bg-white transition-all h-[56px]">
                 <input
                   type="date" 
                   defaultValue={new Date().toISOString().split('T')[0]}
@@ -117,7 +117,7 @@ export default function Banner() {
               <label className="absolute  -top-2 left-3  px-1 text-xs font-medium text-gray-500 z-10">
                 Hành khách
               </label>
-              <div className="flex items-center justify-between border border-gray-300 rounded-lg px-3 py-3 hover:border-blue-400 bg-white transition-all h-full">
+              <div className="flex items-center justify-between border border-gray-300 rounded-lg px-3 py-3 hover:border-pink-400 bg-white transition-all h-full">
                 <button
                   onClick={handleDecrement}
                   className="w-8 h-8 flex items-center justify-center rounded hover:bg-gray-100 text-gray-500 transition-colors"
@@ -140,7 +140,7 @@ export default function Banner() {
               </div>
             </div>
 
-            <button className="bg-[#0078FF] hover:bg-blue-600 text-white h-[56px] px-6 rounded-lg shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2 font-bold text-base whitespace-nowrap">
+            <button className="bg-[#D83875] hover:bg-pink-600 text-white h-[56px] px-6 rounded-lg shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2 font-bold text-base whitespace-nowrap">
               <span className="hidden lg:inline">Tìm kiếm</span>
               <span className="lg:hidden">Tìm kiếm</span>
             </button>

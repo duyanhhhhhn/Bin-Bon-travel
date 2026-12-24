@@ -54,7 +54,7 @@ export default function CreateTourPage() {
           <nav className="flex items-center text-xs text-slate-500 mb-3">
             <Link
               href="/admin"
-              className="hover:text-[#13daec] transition-colors"
+              className="hover:text-[#C72D6B] transition-colors"
             >
               CMS
             </Link>
@@ -90,7 +90,7 @@ export default function CreateTourPage() {
                 Hủy Bỏ
               </a>
               
-              <button className="px-5 py-2 bg-[#13daec] hover:bg-[#13daec] text-white font-bold text-sm rounded-lg transition-all shadow-md shadow-sky-200">
+              <button className="px-5 py-2 bg-[#C72D6B] hover:bg-[#A7245B] text-white font-bold text-sm rounded-lg transition-all shadow-md shadow-pink-200">
                 Xuất Bản Tour
               </button>
             </div>

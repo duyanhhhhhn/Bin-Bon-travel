@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Minh Hy Travels",
-  description: "Minh Hy Travels",
+  title: "Bin Bon Travels",
+  description: "Bin Bon Travels",
 };
 
 export default function RootLayout({

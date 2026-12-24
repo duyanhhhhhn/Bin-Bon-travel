@@ -5,27 +5,27 @@ const contactLinks = [
   {
     name: "Hotline",
     icon: "/social/call.svg",
-    href: "tel:0393934534", // Thay số điện thoại của bạn
+    href: "tel:0945474264", // Thay số điện thoại của bạn
     delay: "delay-0",
   },
   {
     name: "Zalo",
     icon: "/social/zalo_blue.svg",
     color: "bg-blue-600", // Màu xanh Zalo
-    href: "https://zalo.me/0393934534", // Link Zalo của bạn
+    href: "https://zalo.me/0945474264", // Link Zalo của bạn
     delay: "delay-100",
   },
   {
     name: "WhatsApp",
     icon: "/social/Whatapps.svg",
-    href: "https://wa.me/0393934534",
+    href: "https://wa.me/0945474264",
     delay: "delay-200",
   },
   {
     name: "Viber",
     icon: "/social/Viber.svg",
     color: "bg-[#7360F2]", // Màu tím Viber
-    href: "viber://chat?number=%2B0393934534",
+    href: "viber://chat?number=%2B0945474264",
     delay: "delay-300",
   },
   {
@@ -33,13 +33,6 @@ const contactLinks = [
     icon: "/social/telegram.svg",
     color: "bg-[#23A0DE]", // Màu xanh Telegram
     href: "https://t.me/minhhytravel",
-    delay: "delay-400",
-  },
-  {
-    name: "WeChat",
-    icon: "/social/wechat.svg",
-    color: "bg-[#44B036]", // Màu xanh WeChat
-    href: "https://wechat.com/minhhytravel",
     delay: "delay-400",
   },
 ];

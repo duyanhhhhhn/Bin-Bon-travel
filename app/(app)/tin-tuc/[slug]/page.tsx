@@ -14,32 +14,32 @@ import Link from "next/link";
 
 export default function TinTucDetailPage() {
   return (
-    <div className="bg-[#f6f7f8] font-sans text-[#111618] antialiased min-h-screen">
+    <div className="bg-[#FDF8FA] font-sans text-[#2E1422] antialiased min-h-screen">
       <main className="w-full max-w-7xl mx-auto px-4 md:px-8 xl:px-10 py-6 md:py-10">
         {/* Breadcrumbs (Điều hướng) */}
         <div className="flex flex-wrap items-center gap-2 mb-6 text-sm">
           <a
             href="#"
-            className="text-[#617c89] hover:text-[#13a4ec] transition-colors font-medium"
+            className="text-[#6E4B5A] hover:text-[#E94884] transition-colors font-medium"
           >
             Trang chủ
           </a>
-          <ChevronRight sx={{ fontSize: 16 }} className="text-[#617c89]" />
+          <ChevronRight sx={{ fontSize: 16 }} className="text-[#6E4B5A]" />
           <a
             href="#"
-            className="text-[#617c89] hover:text-[#13a4ec] transition-colors font-medium"
+            className="text-[#6E4B5A] hover:text-[#E94884] transition-colors font-medium"
           >
             Blog
           </a>
-          <ChevronRight sx={{ fontSize: 16 }} className="text-[#617c89]" />
+          <ChevronRight sx={{ fontSize: 16 }} className="text-[#6E4B5A]" />
           <a
             href="#"
-            className="text-[#617c89] hover:text-[#13a4ec] transition-colors font-medium"
+            className="text-[#6E4B5A] hover:text-[#E94884] transition-colors font-medium"
           >
             Việt Nam
           </a>
-          <ChevronRight sx={{ fontSize: 16 }} className="text-[#617c89]" />
-          <span className="text-[#111618] font-semibold line-clamp-1">
+          <ChevronRight sx={{ fontSize: 16 }} className="text-[#6E4B5A]" />
+          <span className="text-[#2E1422] font-semibold line-clamp-1">
             10 Viên Ngọc Ẩn
           </span>
         </div>
@@ -50,15 +50,15 @@ export default function TinTucDetailPage() {
             {/* Tiêu đề bài viết */}
             <div className="flex flex-col gap-4">
               <div className="inline-flex">
-                <span className="px-3 py-1 rounded-full bg-[#13a4ec]/10 text-[#13a4ec] text-xs font-bold uppercase tracking-wider">
+                <span className="px-3 py-1 rounded-full bg-[#E94884]/10 text-[#E94884] text-xs font-bold uppercase tracking-wider">
                   Mẹo Du Lịch
                 </span>
               </div>
-              <h1 className="text-[#111618] text-3xl md:text-4xl lg:text-5xl font-black leading-tight tracking-[-0.02em]">
+              <h1 className="text-[#2E1422] text-3xl md:text-4xl lg:text-5xl font-black leading-tight tracking-[-0.02em]">
                 10 Viên Ngọc Ẩn Tại Việt Nam Cho Chuyến Phiêu Lưu Tiếp Theo Của
                 Bạn
               </h1>
-              <p className="text-[#617c89] text-base md:text-lg">
+              <p className="text-[#6E4B5A] text-base md:text-lg">
                 Khám phá vẻ đẹp hoang sơ của Việt Nam bên ngoài những cung đường
                 du lịch quen thuộc. Hướng dẫn cho những trải nghiệm chân thực
                 nhất.
@@ -66,24 +66,24 @@ export default function TinTucDetailPage() {
             </div>
 
             {/* Thông tin tác giả */}
-            <div className="flex items-center justify-between border-y border-[#f0f3f4] py-6 my-2">
+            <div className="flex items-center justify-between border-y border-[#F9EBF0] py-6 my-2">
               <div className="flex items-center gap-4">
               
                 <div className="flex flex-col">
-                  <span className="text-[#111618] font-bold text-lg leading-tight">
+                  <span className="text-[#2E1422] font-bold text-lg leading-tight">
                     Sarah Jenkins
                   </span>
-                  <div className="flex flex-wrap items-center gap-2 text-sm text-[#617c89]">
+                  <div className="flex flex-wrap items-center gap-2 text-sm text-[#6E4B5A]">
                     <span>24 Th10, 2023</span>
                   </div>
                 </div>
               </div>
               {/* Nút hành động xã hội */}
               <div className="flex items-center gap-2">
-                <button className="p-2 rounded-full hover:bg-[#f0f3f4] text-[#617c89] hover:text-[#111618] transition-colors">
+                <button className="p-2 rounded-full hover:bg-[#F9EBF0] text-[#6E4B5A] hover:text-[#2E1422] transition-colors">
                   <Share />
                 </button>
-                <button className="p-2 rounded-full hover:bg-[#f0f3f4] text-[#617c89] hover:text-[#111618] transition-colors">
+                <button className="p-2 rounded-full hover:bg-[#F9EBF0] text-[#6E4B5A] hover:text-[#2E1422] transition-colors">
                   <BookmarkBorder />
                 </button>
               </div>
@@ -99,7 +99,7 @@ export default function TinTucDetailPage() {
             </div>
 
             {/* Nội dung chính */}
-            <div className="text-[#111618] leading-relaxed font-normal text-lg">
+            <div className="text-[#2E1422] leading-relaxed font-normal text-lg">
               <p className="text-lg md:text-xl leading-8 mb-6">
                 Việt Nam là một đất nước có vẻ đẹp thiên nhiên ngoạn mục và sự
                 phức tạp về văn hóa, của những siêu đô thị năng động và những
@@ -109,7 +109,7 @@ export default function TinTucDetailPage() {
                 hứa hẹn một hành trình khó quên.
               </p>
 
-              <h2 className="text-2xl md:text-3xl font-bold text-[#111618] mt-10 mb-4">
+              <h2 className="text-2xl md:text-3xl font-bold text-[#2E1422] mt-10 mb-4">
                 1. Khu Bảo Tồn Thiên Nhiên Pù Luông
               </h2>
               <p className="mb-6">
@@ -122,8 +122,8 @@ export default function TinTucDetailPage() {
                 cảnh đông đúc.
               </p>
 
-              <div className="my-8 border-l-4 border-[#13a4ec] pl-6 py-2 bg-[#f0f3f4] rounded-r-lg">
-                <p className="text-xl font-medium italic text-[#111618]">
+              <div className="my-8 border-l-4 border-[#E94884] pl-6 py-2 bg-[#F9EBF0] rounded-r-lg">
+                <p className="text-xl font-medium italic text-[#2E1422]">
                   &quot;Sương sớm lãng đãng trên những đỉnh núi đá vôi ở Pù Luông là
                   cảnh tượng sẽ theo bạn mãi mãi. Đó là định nghĩa lại của sự
                   yên bình.&quot;
@@ -154,7 +154,7 @@ export default function TinTucDetailPage() {
                 </div>
               </div>
 
-              <h2 className="text-2xl md:text-3xl font-bold text-[#111618] mt-10 mb-4">
+              <h2 className="text-2xl md:text-3xl font-bold text-[#2E1422] mt-10 mb-4">
                 2. Côn Đảo
               </h2>
               <p className="mb-6">
@@ -173,46 +173,46 @@ export default function TinTucDetailPage() {
             </div>
 
             {/* Thẻ Tags */}
-            <div className="flex flex-wrap gap-2 mt-8 pt-8 border-t border-[#f0f3f4]">
+            <div className="flex flex-wrap gap-2 mt-8 pt-8 border-t border-[#F9EBF0]">
               <a
                 href="#"
-                className="px-4 py-2 rounded-lg bg-[#f0f3f4] text-sm font-medium text-[#617c89] hover:bg-[#13a4ec] hover:text-white transition-colors"
+                className="px-4 py-2 rounded-lg bg-[#F9EBF0] text-sm font-medium text-[#6E4B5A] hover:bg-[#E94884] hover:text-white transition-colors"
               >
                 #Vietnam
               </a>
               <a
                 href="#"
-                className="px-4 py-2 rounded-lg bg-[#f0f3f4] text-sm font-medium text-[#617c89] hover:bg-[#13a4ec] hover:text-white transition-colors"
+                className="px-4 py-2 rounded-lg bg-[#F9EBF0] text-sm font-medium text-[#6E4B5A] hover:bg-[#E94884] hover:text-white transition-colors"
               >
                 #ThienNhien
               </a>
               <a
                 href="#"
-                className="px-4 py-2 rounded-lg bg-[#f0f3f4] text-sm font-medium text-[#617c89] hover:bg-[#13a4ec] hover:text-white transition-colors"
+                className="px-4 py-2 rounded-lg bg-[#F9EBF0] text-sm font-medium text-[#6E4B5A] hover:bg-[#E94884] hover:text-white transition-colors"
               >
                 #MeoDuLich
               </a>
               <a
                 href="#"
-                className="px-4 py-2 rounded-lg bg-[#f0f3f4] text-sm font-medium text-[#617c89] hover:bg-[#13a4ec] hover:text-white transition-colors"
+                className="px-4 py-2 rounded-lg bg-[#F9EBF0] text-sm font-medium text-[#6E4B5A] hover:bg-[#E94884] hover:text-white transition-colors"
               >
                 #ChauA
               </a>
             </div>
 
             {/* Đăng ký bản tin */}
-            <div className="mt-10 p-8 rounded-2xl bg-[#13a4ec]/5 border border-[#13a4ec]/10 flex flex-col md:flex-row gap-8 items-center">
+            <div className="mt-10 p-8 rounded-2xl bg-[#E94884]/5 border border-[#E94884]/10 flex flex-col md:flex-row gap-8 items-center">
               <div className="flex-1">
-                <div className="flex items-center gap-2 text-[#13a4ec] mb-2">
+                <div className="flex items-center gap-2 text-[#E94884] mb-2">
                   <Mail fontSize="small" />
                   <span className="font-bold uppercase tracking-wider text-xs">
                     Bản Tin
                   </span>
                 </div>
-                <h3 className="text-2xl font-bold text-[#111618] mb-2">
+                <h3 className="text-2xl font-bold text-[#2E1422] mb-2">
                   Nhận ưu đãi du lịch mới nhất
                 </h3>
-                <p className="text-[#617c89]">
+                <p className="text-[#6E4B5A]">
                   Tham gia cùng hơn 50,000 du khách để nhận ưu đãi và mẹo độc
                   quyền.
                 </p>
@@ -220,12 +220,12 @@ export default function TinTucDetailPage() {
               <form className="w-full md:w-auto flex flex-col sm:flex-row gap-3">
                 <input
                   type="email"
-                  className="rounded-lg border-gray-200 bg-white focus:border-[#13a4ec] focus:ring-[#13a4ec] py-3 px-4 min-w-[240px] outline-none border"
+                  className="rounded-lg border-gray-200 bg-white focus:border-[#E94884] focus:ring-[#E94884] py-3 px-4 min-w-[240px] outline-none border"
                   placeholder="Địa chỉ email của bạn"
                 />
                 <button
                   type="button"
-                  className="bg-[#13a4ec] hover:bg-sky-600 text-white font-bold py-3 px-6 rounded-lg transition-colors shadow-lg shadow-sky-200/50"
+                  className="bg-[#E94884] hover:bg-pink-600 text-white font-bold py-3 px-6 rounded-lg transition-colors shadow-lg shadow-pink-200/50"
                 >
                   Đăng Ký
                 </button>
@@ -237,12 +237,12 @@ export default function TinTucDetailPage() {
           <aside className="lg:col-span-4 space-y-8">
             <div className="sticky top-24 space-y-8">
               {/* Widget: Bài viết nổi bật */}
-              <div className="bg-white rounded-xl border border-[#f0f3f4] p-6 shadow-sm">
+              <div className="bg-white rounded-xl border border-[#F9EBF0] p-6 shadow-sm">
                 <div className="flex items-center justify-between mb-6">
-                  <h3 className="text-lg font-bold text-[#111618]">
+                  <h3 className="text-lg font-bold text-[#2E1422]">
                     Tin tức nổi bật
                   </h3>
-                  <TrendingUp className="text-[#617c89]" />
+                  <TrendingUp className="text-[#6E4B5A]" />
                 </div>
                 <div className="flex flex-col gap-6">
                   {/* Bài 1 */}
@@ -255,13 +255,13 @@ export default function TinTucDetailPage() {
                       />
                     </div>
                     <div className="flex flex-col gap-1">
-                      <span className="text-xs font-bold text-[#13a4ec]">
+                      <span className="text-xs font-bold text-[#E94884]">
                         Châu Âu
                       </span>
-                      <h4 className="text-sm font-bold text-[#111618] leading-snug group-hover:text-[#13a4ec] transition-colors line-clamp-2">
+                      <h4 className="text-sm font-bold text-[#2E1422] leading-snug group-hover:text-[#E94884] transition-colors line-clamp-2">
                         Hướng dẫn du lịch Thụy Sĩ tiết kiệm: Rẻ hơn bạn nghĩ
                       </h4>
-                      <span className="text-xs text-[#617c89] mt-1">
+                      <span className="text-xs text-[#6E4B5A] mt-1">
                         20 Th10 • Đọc 6 phút
                       </span>
                     </div>
@@ -277,13 +277,13 @@ export default function TinTucDetailPage() {
                       />
                     </div>
                     <div className="flex flex-col gap-1">
-                      <span className="text-xs font-bold text-[#13a4ec]">
+                      <span className="text-xs font-bold text-[#E94884]">
                         Nhật Bản
                       </span>
-                      <h4 className="text-sm font-bold text-[#111618] leading-snug group-hover:text-[#13a4ec] transition-colors line-clamp-2">
+                      <h4 className="text-sm font-bold text-[#2E1422] leading-snug group-hover:text-[#E94884] transition-colors line-clamp-2">
                         Kyoto vào Thu: Những điểm ngắm lá đỏ đẹp nhất
                       </h4>
-                      <span className="text-xs text-[#617c89] mt-1">
+                      <span className="text-xs text-[#6E4B5A] mt-1">
                         18 Th10 • Đọc 4 phút
                       </span>
                     </div>
@@ -299,13 +299,13 @@ export default function TinTucDetailPage() {
                       />
                     </div>
                     <div className="flex flex-col gap-1">
-                      <span className="text-xs font-bold text-[#13a4ec]">
+                      <span className="text-xs font-bold text-[#E94884]">
                         Biển Đảo
                       </span>
-                      <h4 className="text-sm font-bold text-[#111618] leading-snug group-hover:text-[#13a4ec] transition-colors line-clamp-2">
+                      <h4 className="text-sm font-bold text-[#2E1422] leading-snug group-hover:text-[#E94884] transition-colors line-clamp-2">
                         Top 5 Bãi Biển Hoang Sơ Tại Đông Nam Á
                       </h4>
-                      <span className="text-xs text-[#617c89] mt-1">
+                      <span className="text-xs text-[#6E4B5A] mt-1">
                         29 Th9 • Đọc 7 phút
                       </span>
                     </div>
@@ -321,22 +321,22 @@ export default function TinTucDetailPage() {
                       />
                     </div>
                     <div className="flex flex-col gap-1">
-                      <span className="text-xs font-bold text-[#13a4ec]">
+                      <span className="text-xs font-bold text-[#E94884]">
                         Phiêu Lưu
                       </span>
-                      <h4 className="text-sm font-bold text-[#111618] leading-snug group-hover:text-[#13a4ec] transition-colors line-clamp-2">
+                      <h4 className="text-sm font-bold text-[#2E1422] leading-snug group-hover:text-[#E94884] transition-colors line-clamp-2">
                         Du lịch một mình: Tại sao bạn nên thử trong năm nay
                       </h4>
-                      <span className="text-xs text-[#617c89] mt-1">
+                      <span className="text-xs text-[#6E4B5A] mt-1">
                         15 Th9 • Đọc 5 phút
                       </span>
                     </div>
                   </a>
                 </div>
-                <div className="mt-6 pt-4 border-t border-[#f0f3f4]">
+                <div className="mt-6 pt-4 border-t border-[#F9EBF0]">
                   <Link
                     href="/tin-tuc"
-                    className="flex items-center justify-center gap-2 text-[#13a4ec] text-sm font-bold hover:underline"
+                    className="flex items-center justify-center gap-2 text-[#E94884] text-sm font-bold hover:underline"
                   >
                     Xem tất cả bài viết
                     <ArrowForward sx={{ fontSize: 16 }} />
@@ -345,17 +345,17 @@ export default function TinTucDetailPage() {
               </div>
 
               {/* Widget: Quảng cáo / Khuyến mãi */}
-              <div className="relative overflow-hidden rounded-xl bg-gradient-to-br from-[#13a4ec] to-blue-600 text-white p-8 text-center shadow-lg">
+              <div className="relative overflow-hidden rounded-xl bg-gradient-to-br from-[#E94884] to-pink-600 text-white p-8 text-center shadow-lg">
                 <div className="absolute top-0 right-0 p-4 opacity-10">
                   <FlightTakeoff sx={{ fontSize: 100 }} />
                 </div>
                 <h4 className="relative z-10 text-xl font-bold mb-2">
                   Chào Hè Rực Rỡ!
                 </h4>
-                <p className="relative z-10 text-blue-100 text-sm mb-6">
+                <p className="relative z-10 text-pink-100 text-sm mb-6">
                   Giảm tới 40% vé máy bay đi Việt Nam trong tháng này.
                 </p>
-                <button className="relative z-10 bg-white text-[#13a4ec] px-6 py-2 rounded-lg font-bold text-sm hover:bg-blue-50 transition-colors w-full shadow-sm">
+                <button className="relative z-10 bg-white text-[#E94884] px-6 py-2 rounded-lg font-bold text-sm hover:bg-pink-50 transition-colors w-full shadow-sm">
                   Đặt Ngay
                 </button>
               </div>

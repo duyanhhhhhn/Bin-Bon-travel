@@ -38,15 +38,15 @@ export default function Header() {
           <div className="flex flex-col sm:flex-row items-center space-y-2 sm:space-y-0 sm:space-x-6">
             <a
               href="tel:0393934534"
-              className="flex items-center hover:text-[#1CA8CB] transition-colors font-bold"
+              className="flex items-center hover:text-[#D83875] transition-colors font-bold"
             >
               <CallOutlinedIcon fontSize="small" className="mr-1.5" />
-              <span className="font-medium">0393 934 534</span>
+              <span className="font-medium">0945474264</span>
             </a>
             <span className="hidden sm:inline-block text-gray-300">|</span>
             <a
               href="mailto:minhhytravel@gmail.com"
-              className="hidden md:flex items-center hover:text-[#1CA8CB] transition-colors"
+              className="hidden md:flex items-center hover:text-[#D83875] transition-colors"
             >
               <EmailOutlinedIcon fontSize="small" className="mr-1.5" />
               <span>minhhytravel@gmail.com</span>
@@ -59,15 +59,15 @@ export default function Header() {
                 onClick={() => handleSettingLanguage(lang)}
                 className={`px-3 py-1 rounded-full border ${
                   settingLanguage === lang
-                    ? "border-[#1CA8CB] text-[#1CA8CB] bg-blue-50"
-                    : "border-transparent text-gray-500 hover:text-[#1CA8CB]"
+                    ? "border-[#D83875] text-[#D83875] bg-pink-50"
+                    : "border-transparent text-gray-500 hover:text-[#D83875]"
                 } transition-all font-medium text-xs uppercase`}
               >
                 {lang === "vi"
                   ? "Tiếng Việt"
                   : lang === "en"
-                  ? "English"
-                  : "Chinese"}
+                    ? "English"
+                    : "Chinese"}
               </button>
             ))}
           </div>
@@ -78,7 +78,7 @@ export default function Header() {
       <div className="relative h-24 flex items-center bg-white">
         {/* Background Shape (Giữ nguyên design của bạn) */}
         <div
-          className="absolute top-0 left-0 h-full w-[300px] sm:w-[350px] lg:w-[400px] bg-[#79F7FA]/30 z-0"
+          className="absolute top-0 left-0 h-full w-[260px] sm:w-[320px] lg:w-[380px] bg-[#F8B8C9]/35 z-0"
           style={{ borderBottomRightRadius: "80px" }}
         ></div>
 
@@ -87,21 +87,11 @@ export default function Header() {
             {/* LOGO */}
             <div className="flex items-center">
               <Link href="/" className="flex items-center group">
-                <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-md mr-3 relative overflow-hidden group-hover:scale-105 transition-transform duration-300 border-2 border-white">
-                  <img
-                    src="/logo/logo_minh_hy.png"
-                    alt="Minh Hy Travels"
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-                <div className="flex flex-col">
-                  <span className="text-[#8B5E3C] font-extrabold text-xl sm:text-2xl tracking-wide uppercase leading-none">
-                    Minh Hy
-                  </span>
-                  <span className="text-2xl sm:text-3xl text-gray-800 mt-[-4px] tracking-tight">
-                    Travels
-                  </span>
-                </div>
+                <img
+                  src="/logo/logo_bin_bon.png"
+                  alt="Bin Bon Travel & Laundry"
+                  className="h-14 sm:h-16 md:h-[72px] w-auto object-contain drop-shadow-sm group-hover:scale-105 transition-transform duration-300"
+                />
               </Link>
             </div>
 
@@ -109,14 +99,14 @@ export default function Header() {
             <nav className="hidden lg:flex items-center space-x-6 xl:space-x-8">
               <Link
                 href="/gioi-thieu"
-                className="text-gray-700 hover:text-[#1CA8CB] font-bold text-base transition-colors"
+                className="text-gray-700 hover:text-[#D83875] font-bold text-base transition-colors"
               >
                 Giới Thiệu
               </Link>
 
               {/* --- MEGA MENU: THUÊ XE --- */}
               <div className="relative group h-24 flex items-center">
-                <button className="flex items-center text-gray-700 group-hover:text-[#1CA8CB] font-bold text-base transition-colors focus:outline-none">
+                <button className="flex items-center text-gray-700 group-hover:text-[#D83875] font-bold text-base transition-colors focus:outline-none">
                   Thuê Xe
                   <ExpandMoreIcon
                     fontSize="small"
@@ -129,19 +119,19 @@ export default function Header() {
                   <div className="grid grid-cols-2">
                     {/* Cột 1: Xe Ô tô (Vận tải) */}
                     <div className="p-6 bg-white">
-                      <h4 className="font-bold text-[#1CA8CB] mb-4 text-xs uppercase tracking-wider flex items-center gap-2">
+                      <h4 className="font-bold text-[#D83875] mb-4 text-xs uppercase tracking-wider flex items-center gap-2">
                         <DirectionsCarIcon fontSize="small" /> Xe Du Lịch
                       </h4>
                       <div className="space-y-2">
                         <Link
                           href="/thue-xe/4-cho"
-                          className="flex items-start gap-3 p-3 rounded-lg hover:bg-cyan-50 transition-colors group/item"
+                          className="flex items-start gap-3 p-3 rounded-lg hover:bg-pink-50 transition-colors group/item"
                         >
-                          <div className="mt-1 text-gray-400 group-hover/item:text-[#1CA8CB]">
+                          <div className="mt-1 text-gray-400 group-hover/item:text-[#D83875]">
                             <DirectionsCarIcon />
                           </div>
                           <div>
-                            <p className="font-bold text-gray-800 group-hover/item:text-[#1CA8CB]">
+                            <p className="font-bold text-gray-800 group-hover/item:text-[#D83875]">
                               Xe 4 Chỗ
                             </p>
                             <p className="text-xs text-gray-500">
@@ -151,13 +141,13 @@ export default function Header() {
                         </Link>
                         <Link
                           href="/thue-xe/7-cho"
-                          className="flex items-start gap-3 p-3 rounded-lg hover:bg-cyan-50 transition-colors group/item"
+                          className="flex items-start gap-3 p-3 rounded-lg hover:bg-pink-50 transition-colors group/item"
                         >
-                          <div className="mt-1 text-gray-400 group-hover/item:text-[#1CA8CB]">
+                          <div className="mt-1 text-gray-400 group-hover/item:text-[#D83875]">
                             <AirportShuttleIcon />
                           </div>
                           <div>
-                            <p className="font-bold text-gray-800 group-hover/item:text-[#1CA8CB]">
+                            <p className="font-bold text-gray-800 group-hover/item:text-[#D83875]">
                               Xe 7 Chỗ
                             </p>
                             <p className="text-xs text-gray-500">
@@ -167,13 +157,13 @@ export default function Header() {
                         </Link>
                         <Link
                           href="/thue-xe/16-cho"
-                          className="flex items-start gap-3 p-3 rounded-lg hover:bg-cyan-50 transition-colors group/item"
+                          className="flex items-start gap-3 p-3 rounded-lg hover:bg-pink-50 transition-colors group/item"
                         >
-                          <div className="mt-1 text-gray-400 group-hover/item:text-[#1CA8CB]">
+                          <div className="mt-1 text-gray-400 group-hover/item:text-[#D83875]">
                             <AirportShuttleIcon />
                           </div>
                           <div>
-                            <p className="font-bold text-gray-800 group-hover/item:text-[#1CA8CB]">
+                            <p className="font-bold text-gray-800 group-hover/item:text-[#D83875]">
                               Xe 16/18 Chỗ
                             </p>
                             <p className="text-xs text-gray-500">
@@ -186,7 +176,7 @@ export default function Header() {
 
                     {/* Cột 2: Trải Nghiệm (Jeep & Xe máy) */}
                     <div className="p-6 bg-slate-50">
-                      <h4 className="font-bold text-[#F59E0B] mb-4 text-xs uppercase tracking-wider flex items-center gap-2">
+                      <h4 className="font-bold text-[#A7245B] mb-4 text-xs uppercase tracking-wider flex items-center gap-2">
                         <TerrainIcon fontSize="small" /> Trải Nghiệm
                       </h4>
                       <div className="space-y-2">
@@ -194,11 +184,11 @@ export default function Header() {
                           href="/thue-xe/jeep"
                           className="flex items-start gap-3 p-3 rounded-lg hover:bg-white transition-colors group/item"
                         >
-                          <div className="mt-1 text-gray-400 group-hover/item:text-[#F59E0B]">
+                          <div className="mt-1 text-gray-400 group-hover/item:text-[#A7245B]">
                             <TerrainIcon />
                           </div>
                           <div>
-                            <p className="font-bold text-gray-800 group-hover/item:text-[#F59E0B]">
+                            <p className="font-bold text-gray-800 group-hover/item:text-[#A7245B]">
                               Jeep Tour
                             </p>
                             <p className="text-xs text-gray-500">
@@ -210,11 +200,11 @@ export default function Header() {
                           href="/thue-xe/xe-may"
                           className="flex items-start gap-3 p-3 rounded-lg hover:bg-white transition-colors group/item"
                         >
-                          <div className="mt-1 text-gray-400 group-hover/item:text-[#F59E0B]">
+                          <div className="mt-1 text-gray-400 group-hover/item:text-[#A7245B]">
                             <TwoWheelerIcon />
                           </div>
                           <div>
-                            <p className="font-bold text-gray-800 group-hover/item:text-[#F59E0B]">
+                            <p className="font-bold text-gray-800 group-hover/item:text-[#A7245B]">
                               Thuê Xe Máy
                             </p>
                             <p className="text-xs text-gray-500">
@@ -225,7 +215,7 @@ export default function Header() {
                       </div>
 
                       {/* Promo Box nhỏ */}
-                      <div className="mt-4 bg-gradient-to-r from-[#1CA8CB] to-cyan-600 rounded-lg p-3 text-white text-center shadow-md">
+                      <div className="mt-4 bg-gradient-to-r from-[#D83875] to-[#761645] rounded-lg p-3 text-white text-center shadow-md">
                         <p className="text-xs font-bold">Combo Jeep + Xe Máy</p>
                         <p className="text-[10px] opacity-90">
                           Giảm 10% khi đặt trước
@@ -239,13 +229,13 @@ export default function Header() {
 
               <Link
                 href="/tour-du-lich"
-                className="text-gray-700 hover:text-[#1CA8CB] font-bold text-base transition-colors"
+                className="text-gray-700 hover:text-[#D83875] font-bold text-base transition-colors"
               >
                 Tour Du Lịch
               </Link>
               <Link
                 href="/tin-tuc"
-                className="text-gray-700 hover:text-[#1CA8CB] font-bold text-base transition-colors"
+                className="text-gray-700 hover:text-[#D83875] font-bold text-base transition-colors"
               >
                 Cẩm Nang
               </Link>
@@ -255,7 +245,7 @@ export default function Header() {
             <div className="hidden lg:block">
               <Link
                 href="/dat-xe"
-                className="bg-[#1CA8CB] hover:bg-[#1CA8CB]/90 text-white font-extrabold py-2.5 px-6 rounded-full shadow-lg shadow-cyan-500/30 hover:shadow-cyan-500/50 transition-all duration-300 flex items-center transform hover:-translate-y-0.5"
+                className="bg-[#D83875] hover:bg-[#D83875]/90 text-white font-extrabold py-2.5 px-6 rounded-full shadow-lg shadow-pink-500/30 hover:shadow-pink-500/50 transition-all duration-300 flex items-center transform hover:-translate-y-0.5"
               >
                 <span className="tracking-wider uppercase text-sm">Đặt Xe</span>
                 <ArrowForwardIcon className="ml-2 text-lg" />
@@ -266,7 +256,7 @@ export default function Header() {
             <div className="lg:hidden flex items-center">
               <button
                 onClick={toggleMobileMenu}
-                className="text-gray-700 hover:text-[#1CA8CB] focus:outline-none p-2"
+                className="text-gray-700 hover:text-[#D83875] focus:outline-none p-2"
               >
                 {isMobileMenuOpen ? (
                   <CloseIcon fontSize="large" />
@@ -288,14 +278,14 @@ export default function Header() {
         <nav className="flex flex-col p-4 space-y-1">
           <Link
             href="/"
-            className="font-bold text-gray-700 hover:text-[#1CA8CB] hover:bg-gray-50 px-4 py-3 rounded-lg"
+            className="font-bold text-gray-700 hover:text-[#D83875] hover:bg-gray-50 px-4 py-3 rounded-lg"
             onClick={() => setIsMobileMenuOpen(false)}
           >
             Trang Chủ
           </Link>
           <Link
             href="/gioi-thieu"
-            className="font-bold text-gray-700 hover:text-[#1CA8CB] hover:bg-gray-50 px-4 py-3 rounded-lg"
+            className="font-bold text-gray-700 hover:text-[#D83875] hover:bg-gray-50 px-4 py-3 rounded-lg"
             onClick={() => setIsMobileMenuOpen(false)}
           >
             Giới Thiệu
@@ -305,7 +295,7 @@ export default function Header() {
           <div>
             <button
               onClick={() => setIsMobileRentalOpen(!isMobileRentalOpen)}
-              className="w-full flex justify-between items-center font-bold text-gray-700 hover:text-[#1CA8CB] hover:bg-gray-50 px-4 py-3 rounded-lg"
+              className="w-full flex justify-between items-center font-bold text-gray-700 hover:text-[#D83875] hover:bg-gray-50 px-4 py-3 rounded-lg"
             >
               Thuê Xe
               {isMobileRentalOpen ? (
@@ -326,21 +316,21 @@ export default function Header() {
               </p>
               <Link
                 href="/thue-xe/4-cho"
-                className="block px-4 py-2 text-sm text-gray-600 hover:text-[#1CA8CB]"
+                className="block px-4 py-2 text-sm text-gray-600 hover:text-[#D83875]"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
                 Xe 4 Chỗ
               </Link>
               <Link
                 href="/thue-xe/7-cho"
-                className="block px-4 py-2 text-sm text-gray-600 hover:text-[#1CA8CB]"
+                className="block px-4 py-2 text-sm text-gray-600 hover:text-[#D83875]"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
                 Xe 7 Chỗ
               </Link>
               <Link
                 href="/thue-xe/16-cho"
-                className="block px-4 py-2 text-sm text-gray-600 hover:text-[#1CA8CB]"
+                className="block px-4 py-2 text-sm text-gray-600 hover:text-[#D83875]"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
                 Xe 16 Chỗ
@@ -351,14 +341,14 @@ export default function Header() {
               </p>
               <Link
                 href="/thue-xe/jeep"
-                className="block px-4 py-2 text-sm text-[#F59E0B] font-bold"
+                className="block px-4 py-2 text-sm text-[#A7245B] font-bold"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
                 Jeep Tour
               </Link>
               <Link
                 href="/thue-xe/xe-may"
-                className="block px-4 py-2 text-sm text-gray-600 hover:text-[#1CA8CB] pb-4"
+                className="block px-4 py-2 text-sm text-gray-600 hover:text-[#D83875] pb-4"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
                 Thuê Xe Máy
@@ -368,14 +358,14 @@ export default function Header() {
 
           <Link
             href="/tour-du-lich"
-            className="font-bold text-gray-700 hover:text-[#1CA8CB] hover:bg-gray-50 px-4 py-3 rounded-lg"
+            className="font-bold text-gray-700 hover:text-[#D83875] hover:bg-gray-50 px-4 py-3 rounded-lg"
             onClick={() => setIsMobileMenuOpen(false)}
           >
             Tour Du Lịch
           </Link>
           <Link
             href="/tin-tuc"
-            className="font-bold text-gray-700 hover:text-[#1CA8CB] hover:bg-gray-50 px-4 py-3 rounded-lg"
+            className="font-bold text-gray-700 hover:text-[#D83875] hover:bg-gray-50 px-4 py-3 rounded-lg"
             onClick={() => setIsMobileMenuOpen(false)}
           >
             Cẩm Nang Du Lịch
@@ -384,7 +374,7 @@ export default function Header() {
           <div className="pt-4 px-2">
             <Link
               href="/dat-xe"
-              className="w-full bg-[#1CA8CB] hover:bg-[#1CA8CB]/90 text-white font-extrabold py-3 rounded-full shadow-lg flex items-center justify-center"
+              className="w-full bg-[#D83875] hover:bg-[#D83875]/90 text-white font-extrabold py-3 rounded-full shadow-lg flex items-center justify-center"
               onClick={() => setIsMobileMenuOpen(false)}
             >
               Đặt Xe Ngay <ArrowForwardIcon className="ml-2 text-lg" />

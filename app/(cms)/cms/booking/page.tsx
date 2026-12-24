@@ -112,13 +112,13 @@ export default function BookingManagement() {
   return (
     <div className="flex flex-col h-full bg-background-light dark:bg-background-dark min-h-screen">
       {/* 1. Header Section */}
-      <header className="bg-white dark:bg-[#15222b] border-b border-slate-200 dark:border-slate-800 py-5">
+      <header className="bg-white dark:bg-[#26101B] border-b border-slate-200 dark:border-slate-800 py-5">
         <div className="flex flex-col gap-4">
           {/* Breadcrumbs */}
           <nav className="flex items-center text-sm text-slate-500 dark:text-slate-400">
             <a
               href="/cms/dashboard"
-              className="hover:text-[#13daec] transition-colors"
+              className="hover:text-[#C72D6B] transition-colors"
             >
               Trang chủ
             </a>
@@ -147,7 +147,7 @@ export default function BookingManagement() {
       <div className="flex-1 overflow-auto py-5">
         <div className="flex flex-col gap-6">
           {/* Filters Toolbar */}
-          <div className="bg-white dark:bg-[#15222b] rounded-xl border border-slate-200 dark:border-slate-800 p-4 flex flex-col md:flex-row gap-4 justify-between items-center shadow-sm">
+          <div className="bg-white dark:bg-[#26101B] rounded-xl border border-slate-200 dark:border-slate-800 p-4 flex flex-col md:flex-row gap-4 justify-between items-center shadow-sm">
             {/* Search */}
             <div className="relative w-full md:w-96">
               <div className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400">
@@ -164,7 +164,7 @@ export default function BookingManagement() {
             <div className="flex w-full md:w-auto gap-3 overflow-x-auto pb-1 md:pb-0 no-scrollbar">
               {/* Filter: Payment Status */}
               <div className="relative min-w-[150px]">
-                <select className="w-full appearance-none pl-4 pr-10 py-2.5 bg-white dark:bg-[#15222b] border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 rounded-lg text-sm focus:ring-2 focus:ring-primary outline-none cursor-pointer">
+                <select className="w-full appearance-none pl-4 pr-10 py-2.5 bg-white dark:bg-[#26101B] border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 rounded-lg text-sm focus:ring-2 focus:ring-primary outline-none cursor-pointer">
                   <option value="">Thanh toán</option>
                   <option value="paid">Đã thanh toán</option>
                   <option value="deposit">Đã đặt cọc</option>
@@ -177,7 +177,7 @@ export default function BookingManagement() {
 
               {/* Filter: Order Status */}
               <div className="relative min-w-[150px]">
-                <select className="w-full appearance-none pl-4 pr-10 py-2.5 bg-white dark:bg-[#15222b] border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 rounded-lg text-sm focus:ring-2 focus:ring-primary outline-none cursor-pointer">
+                <select className="w-full appearance-none pl-4 pr-10 py-2.5 bg-white dark:bg-[#26101B] border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 rounded-lg text-sm focus:ring-2 focus:ring-primary outline-none cursor-pointer">
                   <option value="">Trạng thái</option>
                   <option value="pending">Chờ xử lý</option>
                   <option value="confirmed">Đã xác nhận</option>
@@ -199,7 +199,7 @@ export default function BookingManagement() {
           </div>
 
           {/* Table Container */}
-          <div className="bg-white dark:bg-[#15222b] rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden flex flex-col">
+          <div className="bg-white dark:bg-[#26101B] rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden flex flex-col">
             <div className="overflow-x-auto">
               <table className="w-full text-left border-collapse">
                 <thead>
@@ -377,7 +377,7 @@ export default function BookingManagement() {
                 >
                   <ChevronLeft fontSize="small" />
                 </button>
-                <button className="w-8 h-8 rounded-lg bg-[#13daec] text-white text-sm font-bold flex items-center justify-center shadow-sm shadow-primary/30">
+                <button className="w-8 h-8 rounded-lg bg-[#C72D6B] text-white text-sm font-bold flex items-center justify-center shadow-sm shadow-primary/30">
                   1
                 </button>
                 <button className="w-8 h-8 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 text-sm font-medium flex items-center justify-center transition-colors">

@@ -48,7 +48,7 @@ export default function AdminDashboard() {
         ].map((stat, idx) => (
           <div
             key={idx}
-            className="group relative overflow-hidden rounded-xl bg-white p-6 shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg dark:bg-[#15222b] border border-slate-100 dark:border-slate-800"
+            className="group relative overflow-hidden rounded-xl bg-white p-6 shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg dark:bg-[#26101B] border border-slate-100 dark:border-slate-800"
           >
             <div className="flex justify-between items-start">
               <div className="flex flex-col gap-1">
@@ -98,7 +98,7 @@ export default function AdminDashboard() {
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
         {/* --- NEW BAR CHART (Task Performance Style) --- */}
         {/* --- NEW BAR CHART (Task Performance Style) --- */}
-        <div className="rounded-xl bg-white p-6 shadow-sm dark:bg-[#15222b] lg:col-span-2 border border-slate-100 dark:border-slate-800">
+        <div className="rounded-xl bg-white p-6 shadow-sm dark:bg-[#26101B] lg:col-span-2 border border-slate-100 dark:border-slate-800">
           <div className="flex items-center justify-between mb-8">
             <h3 className="text-lg font-bold text-slate-900 dark:text-white">
               Hiệu Suất Đặt Tour
@@ -124,10 +124,10 @@ export default function AdminDashboard() {
                 className="flex flex-col items-center w-full group cursor-pointer"
               >
                 {/* Cột Bar Chart (Đã bỏ overflow-hidden để Tooltip hiện ra ngoài) */}
-                <div className="relative w-8 sm:w-10 md:w-12 h-48 bg-[#EBF5FF] dark:bg-slate-800 rounded-full flex flex-col justify-end">
+                <div className="relative w-8 sm:w-10 md:w-12 h-48 bg-[#FDF2F6] dark:bg-slate-800 rounded-full flex flex-col justify-end">
                   {/* Cột dữ liệu (Màu xanh) */}
                   <div
-                    className="w-full bg-[#2563EB] rounded-full relative transition-all duration-500 group-hover:bg-[#1D4ED8] flex justify-center"
+                    className="w-full bg-[#A7245B] rounded-full relative transition-all duration-500 group-hover:bg-[#851A4B] flex justify-center"
                     style={{ height: `${item.val}%` }}
                   >
                     {/* --- TOOLTIP (Hiện khi hover) --- */}
@@ -144,7 +144,7 @@ export default function AdminDashboard() {
                 </div>
 
                 {/* Nhãn Ngày */}
-                <span className="mt-3 text-xs font-bold text-slate-500 uppercase tracking-wider dark:text-slate-400 group-hover:text-[#2563EB] transition-colors">
+                <span className="mt-3 text-xs font-bold text-slate-500 uppercase tracking-wider dark:text-slate-400 group-hover:text-[#A7245B] transition-colors">
                   {item.day}
                 </span>
               </div>
@@ -153,7 +153,7 @@ export default function AdminDashboard() {
         </div>
 
         {/* Content Status (Giữ nguyên hoặc chỉnh sửa nhẹ) */}
-        <div className="rounded-xl bg-white p-6 shadow-sm dark:bg-[#15222b] border border-slate-100 dark:border-slate-800">
+        <div className="rounded-xl bg-white p-6 shadow-sm dark:bg-[#26101B] border border-slate-100 dark:border-slate-800">
           <div className="mb-6">
             <h3 className="text-lg font-bold text-slate-900 dark:text-white">
               Trạng Thái Nội Dung
@@ -205,7 +205,7 @@ export default function AdminDashboard() {
       </div>
 
       {/* 4. Recent Bookings Table */}
-      <div className="rounded-xl bg-white shadow-sm dark:bg-[#15222b] border border-slate-100 dark:border-slate-800">
+      <div className="rounded-xl bg-white shadow-sm dark:bg-[#26101B] border border-slate-100 dark:border-slate-800">
         <div className="flex items-center justify-between border-b border-slate-100 px-6 py-4 dark:border-slate-800">
           <h3 className="text-lg font-bold text-slate-900 dark:text-white">
             Đơn Đặt Chỗ Gần Đây

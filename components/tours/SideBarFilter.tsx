@@ -74,7 +74,7 @@ export default function SidebarFilter({ onApply }: SidebarFilterProps) {
             value={keyword}
             onChange={(e) => setKeyword(e.target.value)}
             placeholder="Bạn muốn đi đâu?"
-            className="w-full pl-10 pr-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-blue-500 transition-colors"
+            className="w-full pl-10 pr-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-pink-500 transition-colors"
           />
         </div>
       </div>
@@ -84,7 +84,7 @@ export default function SidebarFilter({ onApply }: SidebarFilterProps) {
         <h3 className="font-bold text-lg text-slate-900">Bộ Lọc</h3>
         <button
           onClick={handleReset}
-          className="text-xs font-bold text-blue-500 hover:text-blue-600 uppercase"
+          className="text-xs font-bold text-pink-500 hover:text-pink-600 uppercase"
         >
           Đặt lại
         </button>
@@ -103,10 +103,10 @@ export default function SidebarFilter({ onApply }: SidebarFilterProps) {
             min={0}
             max={10000}
             sx={{
-              color: "#0ea5e9",
+              color: "#D83875",
               "& .MuiSlider-thumb": {
                 backgroundColor: "#fff",
-                border: "2px solid #0ea5e9",
+                border: "2px solid #D83875",
               },
             }}
           />
@@ -142,8 +142,8 @@ export default function SidebarFilter({ onApply }: SidebarFilterProps) {
               onClick={() => setDuration(item === duration ? null : item)}
               className={`px-4 py-2 rounded-full text-xs font-bold border transition-colors ${
                 duration === item
-                  ? "bg-blue-500 text-white border-blue-500"
-                  : "bg-slate-50 text-slate-600 border-slate-200 hover:border-blue-300"
+                  ? "bg-pink-500 text-white border-pink-500"
+                  : "bg-slate-50 text-slate-600 border-slate-200 hover:border-pink-300"
               }`}
             >
               {item}
@@ -166,7 +166,7 @@ export default function SidebarFilter({ onApply }: SidebarFilterProps) {
               onChange={() => handleRatingChange(star)}
               sx={{
                 color: "#cbd5e1",
-                "&.Mui-checked": { color: "#0ea5e9" },
+                "&.Mui-checked": { color: "#D83875" },
               }}
             />
             <div className="flex text-amber-400">
@@ -200,7 +200,7 @@ export default function SidebarFilter({ onApply }: SidebarFilterProps) {
                 onChange={() => handleDestinationChange(dest.name)}
                 sx={{
                   color: "#cbd5e1",
-                  "&.Mui-checked": { color: "#0ea5e9" },
+                  "&.Mui-checked": { color: "#D83875" },
                 }}
               />
               <span className="text-sm text-slate-600 group-hover:text-slate-900">
@@ -218,7 +218,7 @@ export default function SidebarFilter({ onApply }: SidebarFilterProps) {
       <div className="pt-4 border-t border-slate-100 sticky bottom-0 bg-white pb-2">
         <button
           onClick={handleSubmit}
-          className="w-full bg-blue-500 hover:bg-blue-600 text-white font-bold py-3 rounded-xl shadow-lg shadow-blue-500/30 flex items-center justify-center gap-2 transition-all active:scale-[0.98]"
+          className="w-full bg-pink-500 hover:bg-pink-600 text-white font-bold py-3 rounded-xl shadow-lg shadow-pink-500/30 flex items-center justify-center gap-2 transition-all active:scale-[0.98]"
         >
           <FilterList fontSize="small" />
           Áp dụng bộ lọc

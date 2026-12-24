@@ -11,7 +11,7 @@ const reviews = [
     rating: 5,
     date: "20/12/2024",
     content:
-      "Gia đình mình thuê xe 7 chỗ đi Mũi Né 3 ngày 2 đêm. Xe mới, sạch sẽ, máy lạnh mát rượi. Bác tài rất nhiệt tình, giới thiệu nhiều quán ăn ngon rẻ mà không bị chặt chém. Sẽ ủng hộ Minh Hy Travels lần sau!",
+      "Gia đình mình thuê xe 7 chỗ đi Mũi Né 3 ngày 2 đêm. Xe mới, sạch sẽ, máy lạnh mát rượi. Bác tài rất nhiệt tình, giới thiệu nhiều quán ăn ngon rẻ mà không bị chặt chém. Sẽ ủng hộ Bin Bon Travels lần sau!",
   },
   {
     id: 2,
@@ -41,14 +41,14 @@ export default function Feedback() {
       <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* --- HEADING --- */}
         <div className="text-center mb-16">
-          <span className="text-[#0062ff] font-bold tracking-wider uppercase text-sm mb-2 block">
+          <span className="text-[#A7245B] font-bold tracking-wider uppercase text-sm mb-2 block">
             Phản hồi thực tế
           </span>
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
             Khách Hàng Nói Gì Về Chúng Tôi?
           </h2>
           <p className="text-gray-500 max-w-2xl mx-auto">
-            Sự hài lòng của Quý khách là động lực để Minh Hy Travels không ngừng
+            Sự hài lòng của Quý khách là động lực để Bin Bon Travels không ngừng
             nâng cao chất lượng dịch vụ mỗi ngày.
           </p>
         </div>
@@ -85,7 +85,7 @@ export default function Feedback() {
                   <h4 className="font-bold text-gray-900 text-sm flex items-center gap-1">
                     {review.name}
                     <Verified
-                      className="text-[#0062ff]"
+                      className="text-[#A7245B]"
                       style={{ fontSize: 14 }}
                     />
                   </h4>

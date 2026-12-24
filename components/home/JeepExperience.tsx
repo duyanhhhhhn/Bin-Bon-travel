@@ -66,7 +66,7 @@ export default function JeepExperience() {
 
           {/* --- CỘT PHẢI: NỘI DUNG (Content) --- */}
           <div className="lg:pl-10 relative z-10">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1CA8CB] text-white mb-6">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#D83875] text-white mb-6">
               <DirectionsCar fontSize="small" />
               <span className="text-xs font-bold uppercase tracking-wider">
                 Tour Xe Jeep
@@ -76,15 +76,15 @@ export default function JeepExperience() {
             <h2 className="text-4xl md:text-5xl font-black text-slate-900 mb-4 leading-tight">
               XE JEEP TRẢI NGHIỆM
             </h2>
-            <h3 className="text-xl md:text-2xl font-medium text-[#1CA8CB] mb-8">
+            <h3 className="text-xl md:text-2xl font-medium text-[#D83875] mb-8">
               Khám phá Mũi Né – Bàu Trắng – Đồi Cát
             </h3>
 
             {/* Quote nổi bật */}
-            <div className="border-l-4 border-[#1CA8CB] pl-6 py-2 mb-10 bg-orange-50/50 rounded-r-xl">
+            <div className="border-l-4 border-[#D83875] pl-6 py-2 mb-10 bg-orange-50/50 rounded-r-xl">
               <p className="text-xl md:text-2xl font-serif italic text-slate-800 font-bold leading-relaxed">
                 &quot;Jeep là trải nghiệm, <br />
-                <span className="text-[#1CA8CB]">
+                <span className="text-[#D83875]">
                   không phải chỉ là phương tiện.
                 </span>
                 &quot;
@@ -94,7 +94,7 @@ export default function JeepExperience() {
             {/* Danh sách tính năng (Feature List) */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-10">
               <div className="flex items-start gap-4 p-4 rounded-2xl hover:bg-slate-50 transition-colors border border-transparent hover:border-slate-100">
-                <div className="bg-blue-100 text-blue-600 p-3 rounded-xl shrink-0">
+                <div className="bg-pink-100 text-pink-600 p-3 rounded-xl shrink-0">
                   <WbTwilight />
                 </div>
                 <div>
@@ -137,7 +137,7 @@ export default function JeepExperience() {
                 variant="contained"
                 size="large"
                 endIcon={<ArrowForward />}
-                className="bg-[#1CA8CB] hover:bg-[#1CA8CB]/80 rounded-full px-8 py-4 text-base font-bold shadow-xl transition-all"
+                className="bg-[#D83875] hover:bg-[#D83875]/80 rounded-full px-8 py-4 text-base font-bold shadow-xl transition-all"
               >
                 Đặt Jeep Ngay
               </Button>

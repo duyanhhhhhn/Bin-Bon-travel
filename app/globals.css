@@ -4,13 +4,20 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #2e1422;
+  --brand-primary: #d83875;
+  --brand-bright: #e94884;
+  --brand-accent: #c72d6b;
+  --brand-dark: #a7245b;
+  --brand-deep: #761645;
+  --brand-soft: #f8b8c9;
+  --brand-blush: #fce6ea;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #1f0c16;
+    --foreground: #fdf2f6;
   }
 }
 

@@ -9,6 +9,20 @@ const theme = createTheme({
   cssVariables: {
     colorSchemeSelector: 'class',
   },
+  palette: {
+    primary: {
+      main: '#D83875',
+      light: '#F388AA',
+      dark: '#A7245B',
+      contrastText: '#FFFFFF',
+    },
+    secondary: {
+      main: '#761645',
+      light: '#B72A63',
+      dark: '#570F33',
+      contrastText: '#FFFFFF',
+    },
+  },
   // Cấu hình để Material UI không xung đột với Tailwind
   components: {
     MuiCssBaseline: {

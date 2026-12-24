@@ -53,14 +53,14 @@ export default function CreateBlogPage() {
           <nav className="flex items-center text-xs text-slate-500">
             <Link
               href="/admin"
-              className="hover:text-[#13a4ec] transition-colors"
+              className="hover:text-[#E94884] transition-colors"
             >
               CMS
             </Link>
             <span className="mx-2 text-slate-300">/</span>
             <Link
               href="/admin/blog"
-              className="hover:text-[#13a4ec] transition-colors"
+              className="hover:text-[#E94884] transition-colors"
             >
               Tin Tức
             </Link>
@@ -91,10 +91,10 @@ export default function CreateBlogPage() {
               >
                 Hủy Bỏ
               </a>
-            
+
               <button
                 type="submit"
-                className="px-5 py-2 bg-[#13a4ec] hover:bg-[#0b8acb] text-white font-bold text-xs uppercase tracking-wider rounded-lg transition-all shadow-md shadow-sky-100 flex items-center gap-2"
+                className="px-5 py-2 bg-[#E94884] hover:bg-[#A7245B] text-white font-bold text-xs uppercase tracking-wider rounded-lg transition-all shadow-md shadow-pink-100 flex items-center gap-2"
               >
                 <Publish fontSize="small" /> Xuất Bản
               </button>
@@ -129,7 +129,7 @@ export default function CreateBlogPage() {
                   <input
                     id="title"
                     name="title"
-                    className="w-full px-4 py-2.5 bg-white border border-slate-200 rounded-lg text-sm font-medium focus:ring-2 focus:ring-[#13a4ec]/50 focus:border-[#13a4ec] outline-none transition-all placeholder:text-slate-400"
+                    className="w-full px-4 py-2.5 bg-white border border-slate-200 rounded-lg text-sm font-medium focus:ring-2 focus:ring-[#E94884]/50 focus:border-[#E94884] outline-none transition-all placeholder:text-slate-400"
                     placeholder="Nhập tiêu đề hấp dẫn cho bài viết..."
                     type="text"
                     required
@@ -169,7 +169,7 @@ export default function CreateBlogPage() {
                   <textarea
                     id="excerpt"
                     name="excerpt"
-                    className="w-full px-4 py-2.5 bg-white border border-slate-200 rounded-lg text-sm focus:ring-2 focus:ring-[#13a4ec]/50 focus:border-[#13a4ec] outline-none transition-all placeholder:text-slate-400 resize-none"
+                    className="w-full px-4 py-2.5 bg-white border border-slate-200 rounded-lg text-sm focus:ring-2 focus:ring-[#E94884]/50 focus:border-[#E94884] outline-none transition-all placeholder:text-slate-400 resize-none"
                     placeholder="Mô tả ngắn gọn nội dung bài viết (hiển thị trên thẻ bài viết)..."
                     rows={3}
                   ></textarea>
@@ -180,7 +180,7 @@ export default function CreateBlogPage() {
                   <label className="text-sm font-bold text-slate-700">
                     Nội dung bài viết
                   </label>
-                  <div className="border border-slate-200 rounded-lg overflow-hidden focus-within:ring-2 focus-within:ring-[#13a4ec]/50 focus-within:border-[#13a4ec] transition-all bg-white">
+                  <div className="border border-slate-200 rounded-lg overflow-hidden focus-within:ring-2 focus-within:ring-[#E94884]/50 focus-within:border-[#E94884] transition-all bg-white">
                     {/* Toolbar */}
                     <div className="flex flex-wrap items-center gap-1 p-2 bg-slate-50 border-b border-slate-200 text-slate-500">
                       <button
@@ -269,7 +269,7 @@ export default function CreateBlogPage() {
                   </label>
                   <select
                     name="category"
-                    className="w-full px-3 py-2.5 bg-white border border-slate-200 rounded-lg text-sm focus:ring-2 focus:ring-[#13a4ec] outline-none cursor-pointer"
+                    className="w-full px-3 py-2.5 bg-white border border-slate-200 rounded-lg text-sm focus:ring-2 focus:ring-[#E94884] outline-none cursor-pointer"
                   >
                     <option value="">Chọn danh mục</option>
                     <option value="cam-nang">Cẩm Nang Du Lịch</option>
@@ -291,9 +291,9 @@ export default function CreateBlogPage() {
                     />
                     <select
                       name="author"
-                      className="w-full pl-10 pr-3 py-2.5 bg-white border border-slate-200 rounded-lg text-sm focus:ring-2 focus:ring-[#13a4ec] outline-none cursor-pointer"
+                      className="w-full pl-10 pr-3 py-2.5 bg-white border border-slate-200 rounded-lg text-sm focus:ring-2 focus:ring-[#E94884] outline-none cursor-pointer"
                     >
-                      <option value="admin">Minh Hy (Admin)</option>
+                      <option value="admin">Bin Bon (Admin)</option>
                       <option value="editor">Biên Tập Viên</option>
                     </select>
                   </div>
@@ -311,7 +311,7 @@ export default function CreateBlogPage() {
                     />
                     <input
                       name="tags"
-                      className="w-full pl-10 pr-3 py-2.5 bg-white border border-slate-200 rounded-lg text-sm focus:ring-2 focus:ring-[#13a4ec] outline-none"
+                      className="w-full pl-10 pr-3 py-2.5 bg-white border border-slate-200 rounded-lg text-sm focus:ring-2 focus:ring-[#E94884] outline-none"
                       placeholder="dulich, muine, phanthiet..."
                       type="text"
                     />
@@ -326,7 +326,7 @@ export default function CreateBlogPage() {
                   <input
                     type="checkbox"
                     name="isFeatured"
-                    className="w-4 h-4 text-[#13a4ec] border-slate-300 rounded focus:ring-[#13a4ec] cursor-pointer"
+                    className="w-4 h-4 text-[#E94884] border-slate-300 rounded focus:ring-[#E94884] cursor-pointer"
                   />
                   <span className="text-sm font-medium text-slate-700">
                     Đánh dấu bài viết Nổi Bật
@@ -344,7 +344,7 @@ export default function CreateBlogPage() {
                 </h3>
               </div>
               <div className="p-6">
-                <label className="aspect-video w-full border-2 border-dashed border-slate-300 rounded-xl flex flex-col items-center justify-center gap-2 cursor-pointer hover:bg-slate-50 hover:border-[#13a4ec]/50 transition-all group relative overflow-hidden bg-slate-50/50">
+                <label className="aspect-video w-full border-2 border-dashed border-slate-300 rounded-xl flex flex-col items-center justify-center gap-2 cursor-pointer hover:bg-slate-50 hover:border-[#E94884]/50 transition-all group relative overflow-hidden bg-slate-50/50">
                   {thumbnail ? (
                     // eslint-disable-next-line @next/next/no-img-element
                     <img
@@ -355,9 +355,9 @@ export default function CreateBlogPage() {
                   ) : (
                     <div className="flex flex-col items-center text-center p-4">
                       <div className="bg-white p-3 rounded-full shadow-sm mb-2 group-hover:scale-110 transition-transform">
-                        <CloudUpload className="text-[#13a4ec]" />
+                        <CloudUpload className="text-[#E94884]" />
                       </div>
-                      <span className="text-xs font-bold text-slate-600 group-hover:text-[#13a4ec] transition-colors">
+                      <span className="text-xs font-bold text-slate-600 group-hover:text-[#E94884] transition-colors">
                         Click để tải ảnh lên
                       </span>
                       <span className="text-[10px] text-slate-400 mt-1">
@@ -409,7 +409,7 @@ export default function CreateBlogPage() {
                   </div>
                   <input
                     name="metaTitle"
-                    className="w-full px-3 py-2 bg-white border border-slate-200 text-slate-700 rounded-lg text-sm focus:ring-2 focus:ring-[#13a4ec] outline-none"
+                    className="w-full px-3 py-2 bg-white border border-slate-200 text-slate-700 rounded-lg text-sm focus:ring-2 focus:ring-[#E94884] outline-none"
                     placeholder="Tiêu đề hiển thị trên Google..."
                   />
                 </div>
@@ -424,7 +424,7 @@ export default function CreateBlogPage() {
                   </div>
                   <textarea
                     name="metaDesc"
-                    className="w-full px-3 py-2 bg-white border border-slate-200 text-slate-700 rounded-lg text-sm focus:ring-2 focus:ring-[#13a4ec] outline-none resize-none"
+                    className="w-full px-3 py-2 bg-white border border-slate-200 text-slate-700 rounded-lg text-sm focus:ring-2 focus:ring-[#E94884] outline-none resize-none"
                     placeholder="Mô tả ngắn gọn cho SEO (tối đa 160 ký tự)..."
                     rows={3}
                   ></textarea>
@@ -437,7 +437,7 @@ export default function CreateBlogPage() {
                   </label>
                   <input
                     name="metaKeywords"
-                    className="w-full px-3 py-2 bg-white border border-slate-200 text-slate-700 rounded-lg text-sm focus:ring-2 focus:ring-[#13a4ec] outline-none"
+                    className="w-full px-3 py-2 bg-white border border-slate-200 text-slate-700 rounded-lg text-sm focus:ring-2 focus:ring-[#E94884] outline-none"
                     placeholder="du lịch, phan thiết, mũi né..."
                   />
                 </div>

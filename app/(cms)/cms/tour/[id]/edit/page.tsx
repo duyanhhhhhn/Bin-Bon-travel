@@ -36,7 +36,7 @@ const MOCK_TOUR_DATA = {
   duration: 5,
   destination: "Bali, Indonesia",
   slug: "kham-pha-thien-duong-bali-5n4d",
-  metaTitle: "Tour Bali 5N4Đ - Giá tốt nhất 2024 | Minh Hy Travels",
+  metaTitle: "Tour Bali 5N4Đ - Giá tốt nhất 2024 | Bin Bon Travels",
   metaDesc:
     "Đặt tour du lịch Bali 5 ngày 4 đêm trọn gói vé máy bay. Khám phá văn hóa độc đáo và bãi biển tuyệt đẹp.",
   itinerary: [
@@ -95,7 +95,7 @@ export default function EditTourPage() {
   const handleChange = (
     e: React.ChangeEvent<
       HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement
-    >
+    >,
   ) => {
     const { name, value } = e.target;
     setFormData((prev) => ({ ...prev, [name]: value }));
@@ -118,7 +118,7 @@ export default function EditTourPage() {
   const handleItineraryChange = (
     index: number,
     field: keyof ItineraryItem,
-    value: string
+    value: string,
   ) => {
     const newItinerary = [...itinerary];
     // eslint-disable-next-line @typescript-eslint/ban-ts-comment
@@ -145,7 +145,7 @@ export default function EditTourPage() {
           <nav className="flex items-center text-sm text-slate-500">
             <Link
               href="/admin"
-              className="hover:text-[#13daec] transition-colors"
+              className="hover:text-[#C72D6B] transition-colors"
             >
               CMS
             </Link>
@@ -183,7 +183,7 @@ export default function EditTourPage() {
               <button className="px-5 py-2.5 bg-white border border-slate-300 text-slate-700 font-bold text-sm rounded-lg hover:bg-slate-50 transition-colors flex items-center gap-2">
                 <Visibility fontSize="small" /> Xem Trước
               </button>
-              <button className="bg-[#13daec] hover:bg-[#13daec] text-white px-5 py-2.5 rounded-lg font-bold text-sm transition-colors shadow-sm shadow-sky-200 flex items-center gap-2">
+              <button className="bg-[#C72D6B] hover:bg-[#A7245B] text-white px-5 py-2.5 rounded-lg font-bold text-sm transition-colors shadow-sm shadow-pink-200 flex items-center gap-2">
                 <Save fontSize="small" /> Lưu Thay Đổi
               </button>
             </div>
@@ -281,7 +281,7 @@ export default function EditTourPage() {
                 </h3>
                 <button
                   onClick={addDay}
-                  className="flex items-center gap-1 text-primary hover:text-sky-700 font-bold text-sm transition-colors"
+                  className="flex items-center gap-1 text-primary hover:text-pink-700 font-bold text-sm transition-colors"
                 >
                   <AddCircle fontSize="small" /> Thêm Ngày Mới
                 </button>
@@ -320,7 +320,7 @@ export default function EditTourPage() {
                           handleItineraryChange(
                             index,
                             "description",
-                            e.target.value
+                            e.target.value,
                           )
                         }
                         className="w-full px-4 py-2 bg-white border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-primary outline-none"
