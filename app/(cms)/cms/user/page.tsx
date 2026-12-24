@@ -36,7 +36,7 @@ const users: User[] = [
   {
     id: "USR-001",
     name: "Bin Bon",
-    email: "admin@minhhytravels.com",
+    email: "admin@binbontravels.com",
     phone: "0909 888 777",
     role: "admin",
     roleText: "Quản trị viên",
@@ -51,7 +51,7 @@ const users: User[] = [
   {
     id: "USR-002",
     name: "Trần Biên Tập",
-    email: "editor@minhhytravels.com",
+    email: "editor@binbontravels.com",
     phone: "0912 345 678",
     role: "editor",
     roleText: "Biên tập viên",

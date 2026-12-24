@@ -45,11 +45,11 @@ export default function Header() {
             </a>
             <span className="hidden sm:inline-block text-gray-300">|</span>
             <a
-              href="mailto:minhhytravel@gmail.com"
+              href="mailto:binbontravel@gmail.com"
               className="hidden md:flex items-center hover:text-[#D83875] transition-colors"
             >
               <EmailOutlinedIcon fontSize="small" className="mr-1.5" />
-              <span>minhhytravel@gmail.com</span>
+              <span>binbontravel@gmail.com</span>
             </a>
           </div>
           <div className="flex items-center mt-2 md:mt-0 space-x-3">

@@ -41,7 +41,7 @@ export default function Footer() {
                   icon: <LocationOn />,
                 },
                 { title: "Số điện thoại: 0945474264", icon: <Phone /> },
-                { title: "Email: minhhytravel@gmail.com", icon: <Email /> },
+                { title: "Email: binbontravel@gmail.com", icon: <Email /> },
               ].map((item, index) => (
                 <li key={index}>
                   <a

@@ -32,7 +32,7 @@ const contactLinks = [
     name: "Telegram",
     icon: "/social/telegram.svg",
     color: "bg-[#23A0DE]", // Màu xanh Telegram
-    href: "https://t.me/minhhytravel",
+    href: "https://t.me/binbontravel",
     delay: "delay-400",
   },
 ];

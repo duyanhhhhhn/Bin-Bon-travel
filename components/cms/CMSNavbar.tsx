@@ -104,7 +104,7 @@ export default function CMSNavbar({ onToggleSidebar }: CMSNavbarProps) {
                   Bin Bon Travels
                 </p>
                 <p className="text-xs text-slate-500 dark:text-slate-400 truncate">
-                  admin@minhhytravels.com
+                  admin@binbontravels.com
                 </p>
               </div>
 

@@ -106,7 +106,7 @@ export default function SettingsPage() {
                   </label>
                   <input
                     className="w-full px-4 py-2.5 bg-slate-100 border border-slate-200 text-slate-500 rounded-lg text-sm cursor-not-allowed"
-                    defaultValue="admin@minhhytravels.com"
+                    defaultValue="admin@binbontravels.com"
                     disabled
                     type="email"
                   />
