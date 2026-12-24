@@ -24,7 +24,7 @@ export default function Polices() {
         <div className="flex-1 text-center md:text-left">
           <p className="text-slate-500 mb-2 italic">
             &quot;Chúng tôi hiểu rằng mỗi chuyến đi là một trải nghiệm quý giá.
-            Minh Hy Travels cam kết nỗ lực 200% để bạn có những kỷ niệm đẹp
+            Bin Bon Travels cam kết nỗ lực 200% để bạn có những kỷ niệm đẹp
             nhất.&quot;
           </p>
           <p className="font-bold text-slate-900 mt-4">
